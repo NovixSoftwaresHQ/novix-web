@@ -1,4 +1,4 @@
-// Single registry of all 121 HTML routes.
+// Single registry of all 131 HTML routes.
 import { archives } from './archivesData.js'
 import { articles, legalRoutes, mainRoutes } from './contentRoutes.js'
 import { products } from './productCatalog.js'

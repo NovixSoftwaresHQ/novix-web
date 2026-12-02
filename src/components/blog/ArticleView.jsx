@@ -16,7 +16,7 @@ export default function ArticleView({ path }) {
   const { date, dateLabel } = articles.find((item) => item.path === path)
   const crumbs = [{ label: 'Home', to: '/' }, { label: 'Blog', to: '/blog' }, { label: post.category }]
   usePageMeta({
-    title: article.meta.title, description: article.meta.description, path, exact: true, ogType: 'article', crumbs,
+    title: article.meta.title, description: article.meta.description, path, exact: true, ogType: 'article', shareImage: article.image.startsWith('/') ? article.image : undefined, crumbs,
     nodes: [articleNode({ path, headline: article.heading, description: article.meta.description, image: article.image, datePublished: date })],
   })
   const related = blog.posts.filter((item) => article.related.includes(item.path))

@@ -9,7 +9,7 @@ export default function PageHero({ crumbs, children, className = '', compact = f
         <div className="absolute inset-0 bg-grid-lines opacity-70 bg-grid [mask-image:linear-gradient(#000_40%,transparent)]" />
         <div className="absolute -top-32 left-[30%] h-80 w-[34rem] max-w-full rounded-full accent-glow blur-[120px]" />
       </div>
-      <div className={`container-page pt-10 ${compact ? 'pb-11 lg:pb-14' : 'pb-20 lg:pb-24'}`}>
+      <div className={`container-page pt-10 ${compact ? 'pb-8 sm:pb-11 lg:pb-14' : 'pb-12 sm:pb-20 lg:pb-24'}`}>
         <Breadcrumbs items={crumbs} />
         {children}
       </div>

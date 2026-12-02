@@ -26,15 +26,14 @@ function ModalPanel({ request, onClose }) {
       animate={{ opacity: 1, y: 0, scale: 1 }}
       exit={{ opacity: 0, y: 16, scale: 0.98 }}
       transition={{ duration: 0.24, ease: EASE }}
-      className="relative max-h-[92dvh] w-full max-w-lg overflow-y-auto overscroll-contain rounded-t-panel border border-edge bg-surface shadow-lift sm:rounded-panel"
+      className="relative max-h-[85dvh] w-full max-w-lg overflow-y-auto overscroll-contain rounded-panel border border-edge bg-surface shadow-lift"
     >
-      <div aria-hidden="true" className="h-0.5 bg-primary/60" />
-      <div className="p-6 sm:p-8">
-        <button type="button" onClick={onClose} aria-label="Close" className="absolute right-3 top-4 grid h-11 w-11 place-items-center rounded-control text-body transition hover:bg-raised hover:text-heading">
+      <div className="p-4 sm:p-8">
+        <button type="button" onClick={onClose} aria-label="Close" className="absolute right-2 top-3 grid h-11 w-11 place-items-center rounded-control text-body transition hover:bg-raised hover:text-heading">
           <X aria-hidden="true" className="h-5 w-5" />
         </button>
-        <h2 id={`${uid}-title`} className="heading-section pr-12 text-2xl">{enquiryLabel}</h2>
-        <p id={`${uid}-intro`} className="mb-5 mt-2 text-sm leading-6">
+        <h2 id={`${uid}-title`} className="heading-section pr-12 text-xl sm:text-2xl">{enquiryLabel}</h2>
+        <p id={`${uid}-intro`} className="mb-4 mt-1.5 text-sm leading-6 sm:mb-5 sm:mt-2">
           {request.topic && <>About: <span className="font-semibold text-heading">{request.topic}</span>. </>}
           Your email and a short summary are enough to start.
         </p>
@@ -66,7 +65,7 @@ export default function ConsultationModal() {
   return (
     <AnimatePresence>
       {request && (
-        <div className="fixed inset-0 z-[60] flex items-end justify-center sm:items-center sm:p-6">
+        <div className="fixed inset-0 z-[60] flex items-center justify-center p-4 sm:p-6">
           <motion.div
             aria-hidden="true"
             onClick={closeConsultation}

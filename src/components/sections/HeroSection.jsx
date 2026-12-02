@@ -46,7 +46,7 @@ function HeroShots() {
       </div>
       <figcaption className="mt-3 text-center text-sm">
         {heroShots.caption}{' '}
-        <Link to={heroShots.link.to} className="inline-block py-1 font-semibold text-primary underline underline-offset-4">{heroShots.link.label}</Link>
+        <Link to={heroShots.link.to} className="inline-block py-3 font-semibold text-primary underline underline-offset-4 sm:py-1">{heroShots.link.label}</Link>
       </figcaption>
     </figure>
   )

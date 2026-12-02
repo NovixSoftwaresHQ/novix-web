@@ -262,7 +262,7 @@ export default {
     "cta": {
       "title": "Planning a cloud migration?",
       "text": "Explain your current systems and your target. We will map a realistic route and point out what is better left alone.",
-      "whatsapp": "https://wa.me/918317020770"
+      "whatsapp": "https://wa.me/919026684201"
     }
   },
   "cloud-architecture-api-microservices": {
@@ -480,7 +480,7 @@ export default {
     "cta": {
       "title": "Planning cloud architecture?",
       "text": "Explain your current systems and your target. We will map a realistic route and point out what is better left alone.",
-      "whatsapp": "https://wa.me/918317020770"
+      "whatsapp": "https://wa.me/919026684201"
     }
   },
   "devops-consulting-services": {
@@ -746,7 +746,7 @@ export default {
     "cta": {
       "title": "Planning DevOps improvements?",
       "text": "Explain your current systems and your target. We will map a realistic route and point out what is better left alone.",
-      "whatsapp": "https://wa.me/918317020770"
+      "whatsapp": "https://wa.me/919026684201"
     }
   },
   "cloud-application-development": {
@@ -1010,7 +1010,7 @@ export default {
     "cta": {
       "title": "Planning a cloud application?",
       "text": "Explain your current systems and your target. We will map a realistic route and point out what is better left alone.",
-      "whatsapp": "https://wa.me/918317020770"
+      "whatsapp": "https://wa.me/919026684201"
     }
   }
 }

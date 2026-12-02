@@ -20,7 +20,7 @@ export default {
       ],
       "description": "A CRM configured around your sales process. Capture leads, track each deal and follow-up, and keep WhatsApp, email and call history in one place for office and field teams.",
       "whatsappLabel": "Talk on WhatsApp",
-      "whatsapp": "https://wa.me/918317020770?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Custom%20CRM%20Software.",
+      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Custom%20CRM%20Software.",
       "highlights": [
         "Configured to your workflows",
         "Web & mobile access",
@@ -315,7 +315,7 @@ export default {
     "cta": {
       "title": "Ask to see the CRM working",
       "text": "Ask for a free demo with no obligation. We will focus on the modules you care about and discuss changes, hosting options and timing.",
-      "whatsapp": "https://wa.me/918317020770?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Custom%20CRM%20Software."
+      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Custom%20CRM%20Software."
     }
   },
   "erp-software": {
@@ -337,7 +337,7 @@ export default {
       ],
       "description": "ERP software configured for manufacturers, distributors and multi-branch businesses. Finance, inventory, production, HR and reporting work from the same data.",
       "whatsappLabel": "Talk on WhatsApp",
-      "whatsapp": "https://wa.me/918317020770?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Enterprise%20ERP%20Software.",
+      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Enterprise%20ERP%20Software.",
       "highlights": [
         "Configured to your workflows",
         "Web & mobile access",
@@ -632,7 +632,7 @@ export default {
     "cta": {
       "title": "Ask to see the ERP working",
       "text": "Ask for a free demo with no obligation. We will focus on the modules you care about and discuss changes, hosting options and timing.",
-      "whatsapp": "https://wa.me/918317020770?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Enterprise%20ERP%20Software."
+      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Enterprise%20ERP%20Software."
     }
   },
   "billing-software": {
@@ -654,7 +654,7 @@ export default {
       ],
       "description": "Serve shoppers faster at every counter by scanning barcodes and printing thermal receipts, while stock figures update as each sale is made.",
       "whatsappLabel": "Talk on WhatsApp",
-      "whatsapp": "https://wa.me/918317020770?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Retail%20%26%20Wholesale%20Billing%20Software.",
+      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Retail%20%26%20Wholesale%20Billing%20Software.",
       "highlights": [
         "Configured to your workflows",
         "Web & mobile access",
@@ -943,7 +943,7 @@ export default {
     "cta": {
       "title": "Ask to see the billing software working",
       "text": "Ask for a free demo with no obligation. We will focus on the modules you care about and discuss changes, hosting options and timing.",
-      "whatsapp": "https://wa.me/918317020770?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Retail%20%26%20Wholesale%20Billing%20Software."
+      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Retail%20%26%20Wholesale%20Billing%20Software."
     }
   },
   "billing-gst-software": {
@@ -965,7 +965,7 @@ export default {
       ],
       "description": "Create GST invoices, e-invoices and e-way bills, with payment reminders and multi-bank reconciliation.",
       "whatsappLabel": "Talk on WhatsApp",
-      "whatsapp": "https://wa.me/918317020770?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20GST%20Billing%20%26%20Invoicing%20Software.",
+      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20GST%20Billing%20%26%20Invoicing%20Software.",
       "highlights": [
         "Configured to your workflows",
         "Web & mobile access",
@@ -1253,7 +1253,7 @@ export default {
     "cta": {
       "title": "Ask to see GST billing working",
       "text": "Ask for a free demo with no obligation. We will focus on the modules you care about and discuss changes, hosting options and timing.",
-      "whatsapp": "https://wa.me/918317020770?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20GST%20Billing%20%26%20Invoicing%20Software."
+      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20GST%20Billing%20%26%20Invoicing%20Software."
     }
   },
   "inventory-management-software": {
@@ -1275,7 +1275,7 @@ export default {
       ],
       "description": "Follow materials and finished goods as they move between shops, warehouses and distribution centres, with barcode scanning and stock forecasts.",
       "whatsappLabel": "Talk on WhatsApp",
-      "whatsapp": "https://wa.me/918317020770?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Inventory%20%26%20Warehouse%20Software.",
+      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Inventory%20%26%20Warehouse%20Software.",
       "highlights": [
         "Configured to your workflows",
         "Web & mobile access",
@@ -1564,7 +1564,7 @@ export default {
     "cta": {
       "title": "Ask to see the stock software working",
       "text": "Ask for a free demo with no obligation. We will focus on the modules you care about and discuss changes, hosting options and timing.",
-      "whatsapp": "https://wa.me/918317020770?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Inventory%20%26%20Warehouse%20Software."
+      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Inventory%20%26%20Warehouse%20Software."
     }
   },
   "hr-payroll-software": {
@@ -1586,7 +1586,7 @@ export default {
       ],
       "description": "Hiring, onboarding, biometric attendance, leave, PF, ESI and TDS calculations and payroll in one HR system.",
       "whatsappLabel": "Talk on WhatsApp",
-      "whatsapp": "https://wa.me/918317020770?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20HRMS%20%26%20Payroll%20Software.",
+      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20HRMS%20%26%20Payroll%20Software.",
       "highlights": [
         "Configured to your workflows",
         "Web & mobile access",
@@ -1875,7 +1875,7 @@ export default {
     "cta": {
       "title": "Ask to see the HR and payroll software working",
       "text": "Ask for a free demo with no obligation. We will focus on the modules you care about and discuss changes, hosting options and timing.",
-      "whatsapp": "https://wa.me/918317020770?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20HRMS%20%26%20Payroll%20Software."
+      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20HRMS%20%26%20Payroll%20Software."
     }
   },
   "vendor-contract-management-software": {
@@ -1897,7 +1897,7 @@ export default {
       ],
       "description": "Manage vendor onboarding, rate contracts, milestone-based procurement, risk checks and supplier scorecards in one portal.",
       "whatsappLabel": "Talk on WhatsApp",
-      "whatsapp": "https://wa.me/918317020770?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Vendor%20%26%20Contract%20Management.",
+      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Vendor%20%26%20Contract%20Management.",
       "highlights": [
         "Configured to your workflows",
         "Web & mobile access",
@@ -2185,7 +2185,7 @@ export default {
     "cta": {
       "title": "Ask to see vendor management working",
       "text": "Ask for a free demo with no obligation. We will focus on the modules you care about and discuss changes, hosting options and timing.",
-      "whatsapp": "https://wa.me/918317020770?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Vendor%20%26%20Contract%20Management."
+      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Vendor%20%26%20Contract%20Management."
     }
   },
   "construction-management-software": {
@@ -2207,7 +2207,7 @@ export default {
       ],
       "description": "Keep site costs in check across projects with daily progress reports, bills of quantities (BoQ), material requests and subcontractor billing.",
       "whatsappLabel": "Talk on WhatsApp",
-      "whatsapp": "https://wa.me/918317020770?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Construction%20ERP%20Software.",
+      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Construction%20ERP%20Software.",
       "highlights": [
         "Configured to your workflows",
         "Web & mobile access",
@@ -2495,7 +2495,7 @@ export default {
     "cta": {
       "title": "Ask to see the construction ERP working",
       "text": "Ask for a free demo with no obligation. We will focus on the modules you care about and discuss changes, hosting options and timing.",
-      "whatsapp": "https://wa.me/918317020770?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Construction%20ERP%20Software."
+      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Construction%20ERP%20Software."
     }
   },
   "tender-procurement-software": {
@@ -2517,7 +2517,7 @@ export default {
       ],
       "description": "Run buying from start to finish: publish tenders securely, collect bids online, score technical and price offers and hold live reverse auctions.",
       "whatsappLabel": "Talk on WhatsApp",
-      "whatsapp": "https://wa.me/918317020770?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20E-Tender%20%26%20Procurement%20Software.",
+      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20E-Tender%20%26%20Procurement%20Software.",
       "highlights": [
         "Configured to your workflows",
         "Web & mobile access",
@@ -2805,7 +2805,7 @@ export default {
     "cta": {
       "title": "Ask to see the tender software working",
       "text": "Ask for a free demo with no obligation. We will focus on the modules you care about and discuss changes, hosting options and timing.",
-      "whatsapp": "https://wa.me/918317020770?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20E-Tender%20%26%20Procurement%20Software."
+      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20E-Tender%20%26%20Procurement%20Software."
     }
   },
   "project-management-system": {
@@ -2827,7 +2827,7 @@ export default {
       ],
       "description": "For both client work and internal projects, Gantt timelines, Kanban boards, capacity planning and timesheets help your team stay on top of dates and spending.",
       "whatsappLabel": "Talk on WhatsApp",
-      "whatsapp": "https://wa.me/918317020770?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Project%20Management%20System.",
+      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Project%20Management%20System.",
       "highlights": [
         "Configured to your workflows",
         "Web & mobile access",
@@ -3116,7 +3116,7 @@ export default {
     "cta": {
       "title": "Ask to see the project system working",
       "text": "Ask for a free demo with no obligation. We will focus on the modules you care about and discuss changes, hosting options and timing.",
-      "whatsapp": "https://wa.me/918317020770?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Project%20Management%20System."
+      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Project%20Management%20System."
     }
   }
 }

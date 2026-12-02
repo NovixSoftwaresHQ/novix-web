@@ -1,6 +1,7 @@
 import CTABanner from '../components/sections/CTABanner.jsx'
 import FAQAccordion from '../components/sections/FAQAccordion.jsx'
 import HeroSection from '../components/sections/HeroSection.jsx'
+import LatestArticles from '../components/sections/LatestArticles.jsx'
 import ProcessTimeline from '../components/sections/ProcessTimeline.jsx'
 import ReadyMadeProducts from '../components/sections/ReadyMadeProducts.jsx'
 import SelectedWork from '../components/sections/SelectedWork.jsx'
@@ -28,6 +29,7 @@ export default function HomePage() {
       </ProcessTimeline>
       {/* Renders nothing until testimonials are approved (see README). */}
       <TestimonialsSection />
+      <LatestArticles />
       <FAQAccordion className="surface-alt border-t border-edge" />
       <CTABanner context="Home closing section" />
     </>

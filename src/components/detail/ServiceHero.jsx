@@ -51,7 +51,7 @@ function FormCard({ form, theme, topic }) {
         </div>
       )}
       {theme.chrome === 'phone' && <div aria-hidden="true" className="mx-auto mt-3 h-1.5 w-20 rounded-full bg-edge" />}
-      <div className="p-6 sm:p-7">
+      <div className="p-4 sm:p-7">
         <h2 className="heading-section text-xl">{form.title}</h2>
         {form.subtitle && <p className="mt-1 text-sm leading-6">{form.subtitle}</p>}
         <div className="mt-5">
@@ -83,9 +83,9 @@ export default function ServiceHero({ service }) {
         <div className={`absolute inset-0 ${theme.pattern}`} />
         <div className="absolute -top-32 left-[30%] h-80 w-[34rem] max-w-full rounded-full accent-glow blur-[120px]" />
       </div>
-      <div className="container-page pb-20 pt-10 lg:pb-24">
+      <div className="container-page pb-12 pt-10 sm:pb-20 lg:pb-24">
         <Breadcrumbs items={serviceCrumbs(service)} />
-        <div className={`mt-10 grid items-start gap-12 ${centered ? '' : reversed ? 'lg:grid-cols-[.9fr_1.1fr]' : 'lg:grid-cols-[1.1fr_.9fr]'}`}>
+        <div className={`mt-8 grid items-start gap-8 sm:mt-10 sm:gap-12 ${centered ? '' : reversed ? 'lg:grid-cols-[.9fr_1.1fr]' : 'lg:grid-cols-[1.1fr_.9fr]'}`}>
           {/* Text stays first in the DOM, so it leads on small screens even in the reversed layout. */}
           <Stagger immediate className={`${centered ? 'mx-auto max-w-3xl text-center' : 'lg:pt-6'} ${reversed ? 'lg:order-2' : ''}`}>
             <StaggerItem><Badge tone="brand">{hero.badge}</Badge></StaggerItem>

@@ -62,11 +62,12 @@ for (const path of paths) {
 const missing = await render('/__not-found__')
 write('404.html', document_(missing.html, missing.head))
 
-// No <lastmod>: the content files do not record real change dates.
+// <lastmod> only where the content file records a real date (articles). Other pages carry none rather than a guess.
+const lastmod = new Map(allRoutes.filter((route) => route.date).map((route) => [route.path, route.date]))
 write(
   'sitemap.xml',
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${indexable
-    .map((path) => `  <url><loc>${escape(company.siteUrl + path)}</loc></url>`)
+    .map((path) => `  <url><loc>${escape(company.siteUrl + path)}</loc>${lastmod.has(path) ? `<lastmod>${lastmod.get(path)}</lastmod>` : ''}</url>`)
     .join('\n')}\n</urlset>\n`,
 )
 

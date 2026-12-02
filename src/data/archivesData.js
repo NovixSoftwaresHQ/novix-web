@@ -1,4 +1,4 @@
-// 19 blog category and tag archive routes.
+// 27 blog category and tag archive routes.
 export const archives = [
   { path: "/blog/tag/ai-agents", title: "AI Agents Articles" },
   { path: "/blog/tag/llm-automation", title: "LLM Automation Articles" },
@@ -19,4 +19,12 @@ export const archives = [
   { path: "/blog/tag/jobber", title: "Jobber Articles" },
   { path: "/blog/tag/local-seo-for-plumbers", title: "Local SEO For Plumbers Articles" },
   { path: "/blog/tag/emergency-dispatching", title: "Emergency Dispatching Articles" },
+  { path: "/blog/category/software-strategy", title: "Software Strategy Articles" },
+  { path: "/blog/category/education-software", title: "Education Software Articles" },
+  { path: "/blog/tag/custom-software", title: "Custom Software Articles" },
+  { path: "/blog/tag/ready-made-software", title: "Ready-Made Software Articles" },
+  { path: "/blog/tag/software-planning", title: "Software Planning Articles" },
+  { path: "/blog/tag/school-management", title: "School Management Articles" },
+  { path: "/blog/tag/school-software", title: "School Software Articles" },
+  { path: "/blog/tag/software-buying-guide", title: "Software Buying Guide Articles" },
 ]

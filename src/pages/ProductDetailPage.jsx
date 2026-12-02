@@ -5,6 +5,7 @@ import CardGrid from '../components/detail/CardGrid.jsx'
 import DetailSection from '../components/detail/DetailSection.jsx'
 import HeroHeading from '../components/detail/HeroHeading.jsx'
 import RelatedGrid from '../components/detail/RelatedGrid.jsx'
+import RelatedReading from '../components/detail/RelatedReading.jsx'
 import ProductFeatures from '../components/product/ProductFeatures.jsx'
 import ProductPreview from '../components/product/ProductPreview.jsx'
 import CTABanner from '../components/sections/CTABanner.jsx'
@@ -46,9 +47,9 @@ function ProductHero({ product }) {
           <div className={`absolute inset-0 ${backdrops[variant]}`} />
           <div className="absolute -top-32 left-[30%] h-80 w-[34rem] max-w-full rounded-full accent-glow blur-[120px]" />
         </div>
-        <div className="container-page pb-20 pt-10 lg:pb-24">
+        <div className="container-page pb-12 pt-10 sm:pb-20 lg:pb-24">
           <Breadcrumbs items={productCrumbs(product)} />
-          <div className="mt-10 grid items-center gap-14 lg:grid-cols-[1.05fr_1fr]">
+          <div className="mt-8 grid items-center gap-8 sm:mt-10 sm:gap-14 lg:grid-cols-[1.05fr_1fr]">
             <Stagger immediate>
               <StaggerItem className="flex flex-wrap gap-2">
                 <Badge tone="brand">{hero.eyebrow}</Badge>
@@ -147,6 +148,7 @@ function ProductContent({ product }) {
       <ProcessTimeline id="rollout" eyebrow={rollout.kicker} title={rollout.title} description={rollout.description} steps={rollout.steps} />
       <FAQAccordion items={faq.items} title={faq.title} description={faq.description || undefined} />
       <RelatedGrid eyebrow={related.kicker} title={related.title} description={related.description} items={related.items} allLink={{ label: 'View all products', to: '/products' }} />
+      <RelatedReading path={product.path} />
       <CTABanner title={cta.title} text={cta.text} whatsapp={cta.whatsapp} topic={product.title} />
     </>
   )

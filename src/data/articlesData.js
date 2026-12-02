@@ -1,5 +1,5 @@
 // Full article pages. Bodies are ordered blocks of rich text, not HTML strings.
-// Copy carried over from the previous website, 26 Nov 2026. Safe to edit by hand.
+// Original articles from 26 Nov 2026; two more added 1 and 2 Dec 2026. Safe to edit by hand.
 export const articleDetails = {
   "/blog/autonomous-ai-agents-conversational-copilots-enterprise": {
     "meta": {
@@ -18,8 +18,8 @@ export const articleDetails = {
       "RAG pipelines",
       "Rollout planning"
     ],
-    "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-    "imageAlt": "How to Plan AI Agents and Copilots for Business Systems",
+    "image": "/blog/ai-agents-copilots.jpg",
+    "imageAlt": "Planning AI agents and copilots for business systems",
     "body": [
       {
         "type": "h2",
@@ -164,6 +164,53 @@ export const articleDetails = {
         "content": [
           "An AI agent is useful when it has the right information, can take only safe actions and is checked on an ongoing basis. Novix Softwares can design and build copilots and agents that connect to your support tools, ERP and CRM with these safeguards planned from the outset."
         ]
+      },
+      {
+        "type": "h3",
+        "content": [
+          "Where to Go Next"
+        ]
+      },
+      {
+        "type": "p",
+        "content": [
+          "If you are weighing a pilot, read about our ",
+          {
+            "to": "/ai-agent-development-services",
+            "content": [
+              "AI agent development"
+            ]
+          },
+          ", ",
+          {
+            "to": "/ai-chatbot-development-company",
+            "content": [
+              "AI chatbots"
+            ]
+          },
+          " and ",
+          {
+            "to": "/generative-ai-integration-services",
+            "content": [
+              "generative AI integration"
+            ]
+          },
+          " services, or ",
+          {
+            "to": "/contact",
+            "content": [
+              "describe the task you want to automate"
+            ]
+          },
+          ". If you are still deciding between a product and a build, see ",
+          {
+            "to": "/blog/ready-made-or-custom-software-how-to-decide",
+            "content": [
+              "how to choose between ready-made and custom software"
+            ]
+          },
+          "."
+        ]
       }
     ],
     "tags": [
@@ -198,6 +245,7 @@ export const articleDetails = {
     ],
     "relatedTitle": "Related posts",
     "related": [
+      "/blog/ready-made-or-custom-software-how-to-decide",
       "/blog/custom-plumbing-crm-field-service-management"
     ]
   },
@@ -218,8 +266,8 @@ export const articleDetails = {
       "Field service",
       "Phased rollout"
     ],
-    "image": "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1200&q=80",
-    "imageAlt": "Plumbing technician using a field service management app on a job site",
+    "image": "/blog/plumbing-crm-field-service.jpg",
+    "imageAlt": "A plumbing CRM and field service platform",
     "body": [
       {
         "type": "h2",
@@ -390,6 +438,53 @@ export const articleDetails = {
         "content": [
           "Begin with scheduling, dispatch and the app for technicians. Invoicing and payment come next, followed by marketing automation and reports. Real crews use each stage before the following one starts, which helps the business keep working during the change."
         ]
+      },
+      {
+        "type": "h3",
+        "content": [
+          "Where to Go Next"
+        ]
+      },
+      {
+        "type": "p",
+        "content": [
+          "Our ",
+          {
+            "to": "/custom-crm-development-in-india",
+            "content": [
+              "custom CRM development"
+            ]
+          },
+          " and ",
+          {
+            "to": "/field-service-management-software",
+            "content": [
+              "field service management software"
+            ]
+          },
+          " pages explain how we approach this kind of project. If a ready-made tool might be enough, compare it with our ",
+          {
+            "to": "/crm-software",
+            "content": [
+              "CRM software"
+            ]
+          },
+          " and read ",
+          {
+            "to": "/blog/ready-made-or-custom-software-how-to-decide",
+            "content": [
+              "how to decide between ready-made and custom software"
+            ]
+          },
+          ". To talk through your own jobs and crews, ",
+          {
+            "to": "/contact",
+            "content": [
+              "get in touch"
+            ]
+          },
+          "."
+        ]
       }
     ],
     "tags": [
@@ -436,7 +531,530 @@ export const articleDetails = {
     ],
     "relatedTitle": "Related posts",
     "related": [
+      "/blog/ready-made-or-custom-software-how-to-decide",
       "/blog/autonomous-ai-agents-conversational-copilots-enterprise"
+    ]
+  },
+  "/blog/ready-made-or-custom-software-how-to-decide": {
+    "meta": {
+      "title": "Ready-Made or Custom Software? How to Decide",
+      "description": "A plain guide to choosing between ready-made software and a custom build: what to check, when each one fits and how to start with a small pilot."
+    },
+    "badge": "SOFTWARE STRATEGY",
+    "heading": "Ready-Made or Custom Software? How to Decide for Your Business",
+    "summary": "A practical way to choose between software you can set up quickly and software built around your process, with questions to ask before you spend.",
+    "meta2": [
+      "Novix Softwares",
+      "6 min read"
+    ],
+    "highlights": [
+      "Decision checklist",
+      "Cost and risk",
+      "Start small"
+    ],
+    "image": "/blog/ready-made-or-custom-software.jpg",
+    "imageAlt": "Ready-made or custom software: how to decide for your business",
+    "body": [
+      {
+        "type": "h2",
+        "content": [
+          "Start With the Job, Not the Software"
+        ]
+      },
+      {
+        "type": "p",
+        "content": [
+          "Most businesses compare tools before they have written down what the work looks like. Begin with one process that costs you time or causes mistakes, such as following up sales enquiries, billing customers or taking attendance. Write down who does each step, which records they touch and where things go wrong. That list is what you test every option against."
+        ]
+      },
+      {
+        "type": "h2",
+        "content": [
+          "When Ready-Made Software Is the Better Choice"
+        ]
+      },
+      {
+        "type": "p",
+        "content": [
+          "A ready-made product is usually right when your process looks like most other businesses’ processes. Accounts, stock, payroll, admissions and sales follow-up are common examples. ",
+          {
+            "to": "/products",
+            "content": [
+              "Ready-made products"
+            ]
+          },
+          " come with screens and reports already designed, so most of the work is setting them up around your workflow and training your staff, not building from nothing. Our ",
+          {
+            "to": "/crm-software",
+            "content": [
+              "CRM software"
+            ]
+          },
+          ", ",
+          {
+            "to": "/erp-software",
+            "content": [
+              "ERP software"
+            ]
+          },
+          ", ",
+          {
+            "to": "/hr-payroll-software",
+            "content": [
+              "HR and payroll software"
+            ]
+          },
+          " and ",
+          {
+            "to": "/billing-gst-software",
+            "content": [
+              "GST billing software"
+            ]
+          },
+          " are set up this way."
+        ]
+      },
+      {
+        "type": "ul",
+        "items": [
+          [
+            "Your steps match a common process, with only small differences."
+          ],
+          [
+            "You want to start soon and can change a few habits to suit the software."
+          ],
+          [
+            "You do not need to connect it to unusual systems or equipment."
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "content": [
+          "When Custom Software Is Worth Considering"
+        ]
+      },
+      {
+        "type": "p",
+        "content": [
+          "Custom software makes sense when the way you work is part of what sets your business apart, or when no product handles an important step. ",
+          {
+            "to": "/custom-software-development-company-in-india",
+            "content": [
+              "Custom software development"
+            ]
+          },
+          " starts from your process instead of a fixed set of screens."
+        ]
+      },
+      {
+        "type": "ul",
+        "items": [
+          [
+            "A step in your process has no equivalent in the products you have tried, so staff keep it in spreadsheets or on paper."
+          ],
+          [
+            "You need to connect several systems, devices or partner services that ready-made tools do not link."
+          ],
+          [
+            "You are building a product to sell to others, for example a ",
+            {
+              "to": "/saas-application-development",
+              "content": [
+                "SaaS application"
+              ]
+            },
+            "."
+          ],
+          [
+            "Your customers or staff need a ",
+            {
+              "to": "/custom-portal-development",
+              "content": [
+                "portal"
+              ]
+            },
+            " or app that follows your own rules."
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "content": [
+          "Two examples from this blog show needs that standard products do not cover: a ",
+          {
+            "to": "/blog/custom-plumbing-crm-field-service-management",
+            "content": [
+              "plumbing CRM and field service platform"
+            ]
+          },
+          " and a guide to ",
+          {
+            "to": "/blog/autonomous-ai-agents-conversational-copilots-enterprise",
+            "content": [
+              "planning AI agents and copilots for business systems"
+            ]
+          },
+          "."
+        ]
+      },
+      {
+        "type": "h2",
+        "content": [
+          "Questions to Ask Before You Decide"
+        ]
+      },
+      {
+        "type": "ol",
+        "items": [
+          [
+            {
+              "strong": [
+                "Does it handle the main process today?"
+              ]
+            },
+            " Try the product with your own data and a real week of work, not only a demo."
+          ],
+          [
+            {
+              "strong": [
+                "What happens to our records?"
+              ]
+            },
+            " Ask how you can export your data and in what format, so you are never locked in."
+          ],
+          [
+            {
+              "strong": [
+                "Who will maintain it?"
+              ]
+            },
+            " A ready-made vendor updates the software for every customer. Custom software needs someone to fix, update and support it after launch. Agree this before you start."
+          ],
+          [
+            {
+              "strong": [
+                "What will it cost over three years?"
+              ]
+            },
+            " Add licences or subscriptions, setup, training, hosting and support, not only the first quote."
+          ],
+          [
+            {
+              "strong": [
+                "Can it grow with us?"
+              ]
+            },
+            " Check limits on users, branches and connections to other systems."
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "content": [
+          "A Middle Path: Adapt a Product, Then Extend It"
+        ]
+      },
+      {
+        "type": "p",
+        "content": [
+          "You do not always have to pick one. Many businesses start with a ready-made product, set it up around their workflow and add custom pieces later for the few steps that do not fit. This keeps the first release small, which lowers risk. Browse the ",
+          {
+            "to": "/products",
+            "content": [
+              "product catalogue"
+            ]
+          },
+          " to see what is available, or read about our ",
+          {
+            "to": "/services",
+            "content": [
+              "software services"
+            ]
+          },
+          " if you need something built."
+        ]
+      },
+      {
+        "type": "h2",
+        "content": [
+          "Start Small and Ask the People Who Use It"
+        ]
+      },
+      {
+        "type": "p",
+        "content": [
+          "Whichever route you choose, begin with a pilot: one team, one process and a few weeks. Ask the people who use it every day what slowed them down, and fix those points before rolling it out further. A small first step also shows you early whether the software suits how your team really works."
+        ]
+      },
+      {
+        "type": "p",
+        "content": [
+          "If you are unsure which route fits, ",
+          {
+            "to": "/contact",
+            "content": [
+              "tell us about your process"
+            ]
+          },
+          ". We will say whether a product, a custom build or a mix suits it. You can also look at our ",
+          {
+            "to": "/portfolio",
+            "content": [
+              "portfolio"
+            ]
+          },
+          " for work we have delivered."
+        ]
+      }
+    ],
+    "tags": [
+      {
+        "label": "Custom Software",
+        "to": "/blog/tag/custom-software"
+      },
+      {
+        "label": "Ready-Made Software",
+        "to": "/blog/tag/ready-made-software"
+      },
+      {
+        "label": "Software Planning",
+        "to": "/blog/tag/software-planning"
+      }
+    ],
+    "relatedTitle": "Related posts",
+    "related": [
+      "/blog/school-management-software-buyers-checklist",
+      "/blog/custom-plumbing-crm-field-service-management",
+      "/blog/autonomous-ai-agents-conversational-copilots-enterprise"
+    ]
+  },
+  "/blog/school-management-software-buyers-checklist": {
+    "meta": {
+      "title": "School Management Software: A Buyer’s Checklist",
+      "description": "What to check before buying school management software: admissions, fees, exams, attendance, parent messages, your data and support."
+    },
+    "badge": "EDUCATION SOFTWARE",
+    "heading": "School Management Software: A Buyer’s Checklist for Schools and Colleges",
+    "summary": "A simple list of what to check before you choose school or college software, from admissions and fees to exams, parent messages and who owns your data.",
+    "meta2": [
+      "Novix Softwares",
+      "5 min read"
+    ],
+    "highlights": [
+      "Buyer’s checklist",
+      "Schools and colleges",
+      "Questions for vendors"
+    ],
+    "image": "/blog/school-management-software-checklist.jpg",
+    "imageAlt": "School management software: a buyer’s checklist for schools and colleges",
+    "body": [
+      {
+        "type": "h2",
+        "content": [
+          "Why a Checklist Helps"
+        ]
+      },
+      {
+        "type": "p",
+        "content": [
+          "School software touches almost every office: admissions, accounts, teachers, the exam cell, transport and parents. A demo shows the best parts. A checklist makes sure you also look at the parts your staff will use every day."
+        ]
+      },
+      {
+        "type": "h2",
+        "content": [
+          "Core Functions to Check"
+        ]
+      },
+      {
+        "type": "h3",
+        "content": [
+          "Admissions and student records"
+        ]
+      },
+      {
+        "type": "p",
+        "content": [
+          "Check that applications, documents and enrolment sit in one place, and that a student’s record, including class history, contact details and certificates, can be found in seconds. Ask how the system stops duplicate entries."
+        ]
+      },
+      {
+        "type": "h3",
+        "content": [
+          "Fees and accounts"
+        ]
+      },
+      {
+        "type": "p",
+        "content": [
+          "Look for fee structures by class and category, concessions, part payments, receipts and a clear list of who has not paid. If you accept online payments, ask how a payment is matched to the right student without anyone typing it in."
+        ]
+      },
+      {
+        "type": "h3",
+        "content": [
+          "Attendance, timetable and exams"
+        ]
+      },
+      {
+        "type": "p",
+        "content": [
+          "Teachers should be able to mark attendance quickly, timetables should avoid clashes, marks should be entered once, and report cards should print in your own format. Colleges have extra needs such as semester systems, hall tickets and digital mark sheets. See what our ",
+          {
+            "to": "/school-college-erp-software",
+            "content": [
+              "School and college ERP"
+            ]
+          },
+          " covers for those."
+        ]
+      },
+      {
+        "type": "h3",
+        "content": [
+          "Messages to parents"
+        ]
+      },
+      {
+        "type": "p",
+        "content": [
+          "Parents expect attendance alerts, fee reminders and notices. Check how messages are sent, and whether you can write to a whole class or a single parent. Our ",
+          {
+            "to": "/school-management-system",
+            "content": [
+              "School management ERP"
+            ]
+          },
+          " includes a mobile app for teachers and parents."
+        ]
+      },
+      {
+        "type": "h3",
+        "content": [
+          "Transport and other modules"
+        ]
+      },
+      {
+        "type": "p",
+        "content": [
+          "If you run buses, a hostel or a library, ask whether each is part of the system or a separate tool with its own logins. School bus GPS tracking and RFID attendance are part of our school ERP."
+        ]
+      },
+      {
+        "type": "h2",
+        "content": [
+          "Questions to Ask Every Vendor"
+        ]
+      },
+      {
+        "type": "ol",
+        "items": [
+          [
+            "Can we try it with our own class list and fee structure before we decide?"
+          ],
+          [
+            "How do we get our data out if we change vendors later?"
+          ],
+          [
+            "Who sets it up, imports our existing records and trains the staff?"
+          ],
+          [
+            "What support is available during admissions and exam season, when it is needed most?"
+          ],
+          [
+            "Who can see what? Role-based access should stop a teacher from opening fee records, and children’s data needs careful protection. Read the vendor’s privacy policy."
+          ],
+          [
+            "What is the total cost, including setup, SMS or payment charges and yearly support?"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "content": [
+          "Online Learning and Tests"
+        ]
+      },
+      {
+        "type": "p",
+        "content": [
+          "If you also run online classes or tests, check whether that is part of the same system or a separate tool. Our ",
+          {
+            "to": "/e-learning-software",
+            "content": [
+              "e-learning and online tests software"
+            ]
+          },
+          " covers courses, quizzes and certificates, and staff salaries can be handled with ",
+          {
+            "to": "/hr-payroll-software",
+            "content": [
+              "HR and payroll software"
+            ]
+          },
+          "."
+        ]
+      },
+      {
+        "type": "h2",
+        "content": [
+          "Plan the Switch"
+        ]
+      },
+      {
+        "type": "p",
+        "content": [
+          "Move in stages. Start with admissions and fees, then add attendance and exams. Import your records before the session begins, train staff early and choose a quieter time of year. Keep the old process available for a short while, so you can compare results and catch gaps."
+        ]
+      },
+      {
+        "type": "p",
+        "content": [
+          "To see how this fits your school or college, look at the ",
+          {
+            "to": "/school-management-system",
+            "content": [
+              "School management ERP"
+            ]
+          },
+          " page or ",
+          {
+            "to": "/contact",
+            "content": [
+              "contact us"
+            ]
+          },
+          " with the number of students, branches and modules you need. For software beyond schools, read our guide to ",
+          {
+            "to": "/blog/ready-made-or-custom-software-how-to-decide",
+            "content": [
+              "choosing between ready-made and custom software"
+            ]
+          },
+          "."
+        ]
+      }
+    ],
+    "tags": [
+      {
+        "label": "School Management",
+        "to": "/blog/tag/school-management"
+      },
+      {
+        "label": "School Software",
+        "to": "/blog/tag/school-software"
+      },
+      {
+        "label": "Software Buying Guide",
+        "to": "/blog/tag/software-buying-guide"
+      }
+    ],
+    "relatedTitle": "Related posts",
+    "related": [
+      "/blog/ready-made-or-custom-software-how-to-decide",
+      "/blog/autonomous-ai-agents-conversational-copilots-enterprise",
+      "/blog/custom-plumbing-crm-field-service-management"
     ]
   }
 }

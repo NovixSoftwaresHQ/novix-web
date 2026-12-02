@@ -30,7 +30,7 @@ export default function ReadyMadeProducts() {
           </SectionReveal>
           <div className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-3">
             <Button to={all.to} variant="secondary" arrow>{all.label}</Button>
-            <Link to={custom.to} className="inline-block py-1 text-sm font-semibold text-primary underline underline-offset-4">{custom.label}</Link>
+            <Link to={custom.to} className="inline-block py-3 text-sm font-semibold text-primary underline underline-offset-4 sm:py-1">{custom.label}</Link>
           </div>
         </div>
 

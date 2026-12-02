@@ -5,7 +5,7 @@ import { fallbackLinks, submitLead } from '../../lib/submitLead.js'
 import Button from '../ui/Button.jsx'
 
 // Only what is needed to reply and start the conversation is required. Order here is the order on screen.
-const FIELDS = ['email', 'message', 'name', 'phone', 'service']
+const FIELDS = ['name', 'email', 'phone', 'service', 'message']
 const REQUIRED = ['email', 'message']
 
 // `check` runs on any filled value; `empty` applies to required fields only.
@@ -34,9 +34,11 @@ function Field({ id, label, required, error, children }) {
   return (
     <div>
       <label htmlFor={id} className="text-sm font-medium text-heading">
-        {label}{' '}
-        {/* "required" is also announced from the field itself. */}
-        <span aria-hidden={required || undefined} className="font-normal text-body">({required ? 'required' : 'optional'})</span>
+        {label}
+        {/* "required" is announced from the field itself, so the asterisk is only visual. */}
+        {required
+          ? <span aria-hidden="true" className="ml-0.5 text-danger">*</span>
+          : <span className="ml-1.5 text-xs font-normal text-body">Optional</span>}
       </label>
       {children}
       {error && <p id={`${id}-error`} className="mt-1.5 text-sm text-danger">{error}</p>}
@@ -122,29 +124,27 @@ export default function LeadForm({
   }
 
   return (
-    <form noValidate onSubmit={submit} aria-busy={isSending} className={wide ? 'grid items-start gap-4 md:grid-cols-3' : 'space-y-4'}>
+    <form noValidate onSubmit={submit} aria-busy={isSending} className={wide ? 'grid items-start gap-x-4 gap-y-4 sm:gap-y-5 md:grid-cols-3' : 'grid gap-x-4 gap-y-4 sm:grid-cols-2 sm:gap-y-5'}>
+      <Field {...field('name', 'Your name')}>
+        <input {...props('name')} autoComplete="name" placeholder="Full name" />
+      </Field>
       <Field {...field('email', 'Email')}>
         <input {...props('email')} {...(autoFocus && { 'data-autofocus': true })} type="email" autoComplete="email" inputMode="email" placeholder="name@company.com" />
       </Field>
-      <div className={wide ? 'md:col-span-2' : ''}>
-        <Field {...field('message', 'Project summary')}>
-          <textarea {...props('message')} rows={wide ? 2 : 4} placeholder={messagePlaceholder} />
-        </Field>
-      </div>
-      <div className={wide ? 'contents' : 'grid gap-4 sm:grid-cols-2'}>
-        <Field {...field('name', 'Your name')}>
-          <input {...props('name')} autoComplete="name" />
-        </Field>
-        <Field {...field('phone', 'Phone / WhatsApp')}>
-          <input {...props('phone')} type="tel" autoComplete="tel" placeholder="+91 00000 00000" />
-        </Field>
-      </div>
+      <Field {...field('phone', 'Phone / WhatsApp')}>
+        <input {...props('phone')} type="tel" autoComplete="tel" placeholder="+91 00000 00000" />
+      </Field>
       <Field {...field('service', 'Service')}>
         <select {...props('service')}>
           <option value="">Select a service</option>
           {choices.map((option) => <option key={option}>{option}</option>)}
         </select>
       </Field>
+      <div className={wide ? 'md:col-span-3' : 'sm:col-span-2'}>
+        <Field {...field('message', 'Project summary')}>
+          <textarea {...props('message')} rows={wide ? 3 : 4} placeholder={messagePlaceholder} />
+        </Field>
+      </div>
 
       {/* Netlify's spam trap: people never see it, so only a bot that fills in every field gives itself away. */}
       <div hidden>
@@ -154,7 +154,7 @@ export default function LeadForm({
       </div>
 
       {/* Always present, so that changes inside it are announced. */}
-      <div aria-live="polite" className={wide ? 'md:col-span-3 empty:hidden' : 'empty:hidden'}>
+      <div aria-live="polite" className={wide ? 'md:col-span-3 empty:hidden' : 'sm:col-span-2 empty:hidden'}>
         {errorCount > 0 && (
           <p className="sr-only">
             {errorCount === 1 ? '1 field needs attention.' : `${errorCount} fields need attention.`}
@@ -176,13 +176,13 @@ export default function LeadForm({
         )}
       </div>
 
-      <div className={wide ? 'md:col-span-3' : ''}>
+      <div className={wide ? 'md:col-span-3' : 'sm:col-span-2'}>
         {/* aria-disabled rather than disabled, so focus is not lost while sending. */}
-        <Button type="submit" size="lg" arrow={!isSending} aria-disabled={isSending || undefined} className="w-full aria-disabled:cursor-wait aria-disabled:opacity-70">
+        <Button type="submit" size="lg" aria-disabled={isSending || undefined} className="w-full aria-disabled:cursor-wait aria-disabled:opacity-70">
           {isSending ? 'Sending…' : sendLabel}
         </Button>
         <p className="mt-3 text-center text-xs leading-5">
-          What happens next: {afterEnquiry}{' '}
+          <span className="max-sm:hidden">What happens next: {afterEnquiry}{' '}</span>
           <a href="/privacy-policy" target="_blank" rel="noopener" className="font-semibold text-primary underline underline-offset-4">
             Privacy policy<span className="sr-only"> (opens in a new tab)</span>
           </a>

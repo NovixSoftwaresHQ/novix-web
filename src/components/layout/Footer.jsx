@@ -10,7 +10,7 @@ import Logo from './Logo.jsx'
 const creditLink = 'font-semibold text-heading underline underline-offset-4 hover:text-primary'
 const linkClass = 'underline-offset-4 transition-colors hover:text-heading hover:underline focus-visible:text-heading'
 const columnLink = `inline-block py-1 ${linkClass}`
-const contactLink = `flex items-start gap-2.5 py-1 ${linkClass}`
+const contactLink = `flex items-start gap-2.5 py-2.5 sm:py-1 ${linkClass}`
 const icon = 'mt-0.5 h-4 w-4 shrink-0'
 const groupRow = 'sm:grid sm:grid-cols-[6.5rem_minmax(0,1fr)] sm:items-start sm:gap-x-6 sm:py-3'
 const linkList = 'mt-3 space-y-1 text-sm sm:mt-0 sm:flex sm:flex-wrap sm:gap-x-6 sm:gap-y-1 sm:space-y-0'

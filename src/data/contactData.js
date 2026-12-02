@@ -48,7 +48,7 @@ export const contact = {
     "items": [
       {
         "question": "Is there a quicker way to reach you?",
-        "answer": "You can phone or send a WhatsApp message to +91 8317020770 during office hours."
+        "answer": "You can phone or send a WhatsApp message to +91 9026684201 during office hours."
       },
       {
         "question": "What if I need an NDA before sharing my idea?",

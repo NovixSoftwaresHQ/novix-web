@@ -3,6 +3,7 @@ import { CalendarClock, Layers, UsersRound } from 'lucide-react'
 import CardGrid, { CheckList } from '../components/detail/CardGrid.jsx'
 import DetailSection from '../components/detail/DetailSection.jsx'
 import RelatedGrid from '../components/detail/RelatedGrid.jsx'
+import RelatedReading from '../components/detail/RelatedReading.jsx'
 import ServiceHero, { serviceCrumbs } from '../components/detail/ServiceHero.jsx'
 import FeatureVideo from '../components/media/FeatureVideo.jsx'
 import CTABanner from '../components/sections/CTABanner.jsx'
@@ -148,6 +149,7 @@ function ServiceContent({ service }) {
         action={{ label: 'Ask us on WhatsApp', href: company.whatsapp }}
       />
       <RelatedGrid {...service.related} allLink={{ label: 'View all services', to: '/services' }} />
+      <RelatedReading path={service.path} />
       <CTABanner title={service.cta.title} text={service.cta.text} whatsapp={service.cta.whatsapp} topic={service.title} />
     </>
   )

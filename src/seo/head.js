@@ -47,8 +47,9 @@ export const articleNode = ({ path, headline, description, image, datePublished 
   '@id': `${absolute(path)}#article`,
   headline,
   description,
-  image,
+  image: image.startsWith('/') ? absolute(image) : image,
   datePublished,
+  dateModified: datePublished,
   author: { '@id': ORGANIZATION_ID },
   publisher: { '@id': ORGANIZATION_ID },
   mainEntityOfPage: { '@id': `${absolute(path)}#webpage` },
@@ -69,25 +70,27 @@ const faqNode = (items, url) => ({
  * canonical URL or structured data. `exact` uses the title as written.
  */
 export function buildHead(
-  { title, description = '', path, exact = false, noindex = false, type = 'WebPage', ogType = 'website', crumbs, faq, nodes = [] },
+  { title, description = '', path, exact = false, noindex = false, type = 'WebPage', ogType = 'website', shareImage, crumbs, faq, nodes = [] },
   indexable = SITE_INDEXABLE,
 ) {
   const fullTitle = exact || title.includes(company.name) ? title : `${title} | ${company.name}`
   const canonical = path ? absolute(path) : null
   const blocked = noindex || !path
   const robots = !indexable ? 'noindex, nofollow' : blocked ? 'noindex, follow' : INDEX
-  const image = absolute(SHARE_IMAGE.path)
+  // An article may bring its own 1200x630 JPEG cover; every other page uses the shared image.
+  const share = shareImage ? { ...SHARE_IMAGE, path: shareImage } : SHARE_IMAGE
+  const image = absolute(share.path)
 
   const metas = [['name', 'description', description], ['name', 'robots', robots]]
   if (canonical) {
     metas.push(
       ['property', 'og:site_name', company.name], ['property', 'og:locale', 'en_IN'], ['property', 'og:type', ogType],
       ['property', 'og:title', fullTitle], ['property', 'og:description', description], ['property', 'og:url', canonical],
-      ['property', 'og:image', image], ['property', 'og:image:type', SHARE_IMAGE.type],
-      ['property', 'og:image:width', SHARE_IMAGE.width], ['property', 'og:image:height', SHARE_IMAGE.height],
-      ['property', 'og:image:alt', company.name],
+      ['property', 'og:image', image], ['property', 'og:image:type', share.type],
+      ['property', 'og:image:width', share.width], ['property', 'og:image:height', share.height],
+      ['property', 'og:image:alt', title],
       ['name', 'twitter:card', 'summary_large_image'], ['name', 'twitter:title', fullTitle],
-      ['name', 'twitter:description', description], ['name', 'twitter:image', image], ['name', 'twitter:image:alt', company.name],
+      ['name', 'twitter:description', description], ['name', 'twitter:image', image], ['name', 'twitter:image:alt', title],
     )
   }
 

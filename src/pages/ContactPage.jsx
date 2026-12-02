@@ -34,7 +34,7 @@ export default function ContactPage() {
             <ContactIntro eyebrow={contact.eyebrow} title={contact.title} lead={contact.lead} />
             <ContactDetails className="mt-6 hidden lg:block" />
           </div>
-          <div className="card min-w-0 p-5 sm:p-7">
+          <div className="card min-w-0 p-4 sm:p-7">
             <h2 className="heading-section text-2xl">{form.title}</h2>
             <p className="mb-6 mt-2 text-sm">{form.note}</p>
             <LeadForm

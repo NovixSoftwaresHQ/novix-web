@@ -11,7 +11,7 @@ const external = { target: '_blank', rel: 'noreferrer' }
 /** All direct contact details in one panel, with office and hours as quieter footnotes. */
 export default function ContactDetails({ className = '' }) {
   const id = useId()
-  const [primary, secondary] = company.phones
+  const [primary] = company.phones
 
   return (
     <section aria-labelledby={id} className={`rounded-card border border-edge bg-surface p-6 shadow-card ${className}`}>
@@ -32,10 +32,6 @@ export default function ContactDetails({ className = '' }) {
         <ContactMethodRow icon={MessageCircle} label="WhatsApp">
           <a href={chat(primary)} {...external} aria-label={`Chat on WhatsApp at ${primary.label}`} className={linkClass}>
             Chat on WhatsApp
-          </a>
-          {/* Each number opens its own chat. */}
-          <a href={chat(secondary)} {...external} aria-label={`Second number: ${secondary.label} on WhatsApp`} className={`${linkClass} !font-medium !text-body text-sm`}>
-            Second number: <span className="sm:whitespace-nowrap">{secondary.label}</span>
           </a>
         </ContactMethodRow>
       </ul>

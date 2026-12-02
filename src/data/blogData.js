@@ -1,5 +1,5 @@
 // Blog listing, archive metadata and article cards.
-// Copy carried over from the previous website, 26 Nov 2026. Safe to edit by hand.
+// Safe to edit by hand. New articles also need entries in contentRoutes.js and archivesData.js.
 export const blog = {
   "meta": {
     "title": "Software Articles and Insights | Novix Softwares",
@@ -28,6 +28,54 @@ export const blog = {
   },
   "posts": [
     {
+      "path": "/blog/school-management-software-buyers-checklist",
+      "title": "School Management Software: A Buyer’s Checklist for Schools and Colleges",
+      "category": "Education Software",
+      "author": "Novix Softwares",
+      "cardTags": [
+        {
+          "label": "School Management",
+          "to": "/blog/tag/school-management"
+        },
+        {
+          "label": "School Software",
+          "to": "/blog/tag/school-software"
+        },
+        {
+          "label": "Software Buying Guide",
+          "to": "/blog/tag/software-buying-guide"
+        }
+      ],
+      "searchText": "school management software: a buyer’s checklist for schools and colleges a simple list of what to check before you choose school or college software, from admissions and fees to exams, parent messages and who owns your data. school management education software software buying guide education software",
+      "image": "/blog/school-management-software-checklist.jpg",
+      "imageAlt": "School management software: a buyer’s checklist for schools and colleges",
+      "summary": "A simple list of what to check before you choose school or college software, from admissions and fees to exams, parent messages and who owns your data."
+    },
+    {
+      "path": "/blog/ready-made-or-custom-software-how-to-decide",
+      "title": "Ready-Made or Custom Software? How to Decide for Your Business",
+      "category": "Software Strategy",
+      "author": "Novix Softwares",
+      "cardTags": [
+        {
+          "label": "Custom Software",
+          "to": "/blog/tag/custom-software"
+        },
+        {
+          "label": "Ready-Made Software",
+          "to": "/blog/tag/ready-made-software"
+        },
+        {
+          "label": "Software Planning",
+          "to": "/blog/tag/software-planning"
+        }
+      ],
+      "searchText": "ready-made or custom software? how to decide for your business a practical way to choose between software you can set up quickly and software built around your process, with questions to ask before you spend. custom software ready-made software software planning software strategy",
+      "image": "/blog/ready-made-or-custom-software.jpg",
+      "imageAlt": "Ready-made or custom software: how to decide for your business",
+      "summary": "A practical way to choose between software you can set up quickly and software built around your process, with questions to ask before you spend."
+    },
+    {
       "path": "/blog/autonomous-ai-agents-conversational-copilots-enterprise",
       "title": "How to Plan AI Agents and Copilots for Business Systems",
       "category": "AI & Automation",
@@ -47,8 +95,8 @@ export const blog = {
         }
       ],
       "searchText": "how to plan ai agents and copilots for business systems a technical guide to designing systems with several ai agents, secure retrieval-augmented generation (rag) and search indexes that stay up to date. ai & automation ai agents llm automation microservices rag architecture python cloud native cybersecurity",
-      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "imageAlt": "How to Plan AI Agents and Copilots for Business Systems",
+      "image": "/blog/ai-agents-copilots.jpg",
+      "imageAlt": "Planning AI agents and copilots for business systems",
       "summary": "A technical guide to designing systems with several AI agents, secure retrieval-augmented generation (RAG) and search indexes that stay up to date."
     },
     {
@@ -71,8 +119,8 @@ export const blog = {
         }
       ],
       "searchText": "building a plumbing crm and field service platform for us home service firms see why some specialist trade firms in the us are weighing a custom crm against ready tools such as jobber, housecall pro and servicetitan, with live dispatch, automatic lead routing and better margins as the goals. crm & enterprise erp systems plumbing crm us home services field service management trade business software lead generation housecall pro servicetitan jobber local seo for plumbers emergency dispatching",
-      "image": "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1200&q=80",
-      "imageAlt": "Plumbing technician using a field service management app on a job site",
+      "image": "/blog/plumbing-crm-field-service.jpg",
+      "imageAlt": "A plumbing CRM and field service platform",
       "summary": "See why some specialist trade firms in the US are weighing a custom CRM against ready tools such as Jobber, Housecall Pro and ServiceTitan, with live dispatch, automatic lead routing and better margins as the goals."
     }
   ]
@@ -86,6 +134,14 @@ export const blogCategories = [
   {
     "label": "CRM & Enterprise ERP Systems",
     "to": "/blog/category/crm-enterprise-erp-systems"
+  },
+  {
+    "label": "Software Strategy",
+    "to": "/blog/category/software-strategy"
+  },
+  {
+    "label": "Education Software",
+    "to": "/blog/category/education-software"
   }
 ]
 
@@ -157,6 +213,30 @@ export const blogTags = [
   {
     "label": "Emergency Dispatching",
     "to": "/blog/tag/emergency-dispatching"
+  },
+  {
+    "label": "Custom Software",
+    "to": "/blog/tag/custom-software"
+  },
+  {
+    "label": "Ready-Made Software",
+    "to": "/blog/tag/ready-made-software"
+  },
+  {
+    "label": "Software Planning",
+    "to": "/blog/tag/software-planning"
+  },
+  {
+    "label": "School Management",
+    "to": "/blog/tag/school-management"
+  },
+  {
+    "label": "School Software",
+    "to": "/blog/tag/school-software"
+  },
+  {
+    "label": "Software Buying Guide",
+    "to": "/blog/tag/software-buying-guide"
   }
 ]
 
@@ -539,6 +619,166 @@ export const archiveDetails = {
     "filterLabel": "Tag: emergency-dispatching",
     "posts": [
       "/blog/custom-plumbing-crm-field-service-management"
+    ]
+  },
+  "/blog/category/software-strategy": {
+    "meta": {
+      "title": "Software Strategy Articles | Novix Softwares",
+      "description": "Read articles about Software Strategy from Novix Softwares, with practical guides on software, cloud and automation."
+    },
+    "heading": [
+      "Software Strategy ",
+      " ",
+      " ",
+      {
+        "hl": [
+          "Articles"
+        ]
+      }
+    ],
+    "filterLabel": "Category: software-strategy",
+    "posts": [
+      "/blog/ready-made-or-custom-software-how-to-decide"
+    ]
+  },
+  "/blog/category/education-software": {
+    "meta": {
+      "title": "Education Software Articles | Novix Softwares",
+      "description": "Read articles about Education Software from Novix Softwares, with practical guides on software, cloud and automation."
+    },
+    "heading": [
+      "Education Software ",
+      " ",
+      " ",
+      {
+        "hl": [
+          "Articles"
+        ]
+      }
+    ],
+    "filterLabel": "Category: education-software",
+    "posts": [
+      "/blog/school-management-software-buyers-checklist"
+    ]
+  },
+  "/blog/tag/custom-software": {
+    "meta": {
+      "title": "Custom Software Articles | Novix Softwares",
+      "description": "Read articles about Custom Software from Novix Softwares, with practical guides on software, cloud and automation."
+    },
+    "heading": [
+      "Custom Software ",
+      " ",
+      " ",
+      {
+        "hl": [
+          "Articles"
+        ]
+      }
+    ],
+    "filterLabel": "Tag: custom-software",
+    "posts": [
+      "/blog/ready-made-or-custom-software-how-to-decide"
+    ]
+  },
+  "/blog/tag/ready-made-software": {
+    "meta": {
+      "title": "Ready-Made Software Articles | Novix Softwares",
+      "description": "Read articles about Ready-Made Software from Novix Softwares, with practical guides on software, cloud and automation."
+    },
+    "heading": [
+      "Ready-Made Software ",
+      " ",
+      " ",
+      {
+        "hl": [
+          "Articles"
+        ]
+      }
+    ],
+    "filterLabel": "Tag: ready-made-software",
+    "posts": [
+      "/blog/ready-made-or-custom-software-how-to-decide"
+    ]
+  },
+  "/blog/tag/software-planning": {
+    "meta": {
+      "title": "Software Planning Articles | Novix Softwares",
+      "description": "Read articles about Software Planning from Novix Softwares, with practical guides on software, cloud and automation."
+    },
+    "heading": [
+      "Software Planning ",
+      " ",
+      " ",
+      {
+        "hl": [
+          "Articles"
+        ]
+      }
+    ],
+    "filterLabel": "Tag: software-planning",
+    "posts": [
+      "/blog/ready-made-or-custom-software-how-to-decide"
+    ]
+  },
+  "/blog/tag/school-management": {
+    "meta": {
+      "title": "School Management Articles | Novix Softwares",
+      "description": "Read articles about School Management from Novix Softwares, with practical guides on software, cloud and automation."
+    },
+    "heading": [
+      "School Management ",
+      " ",
+      " ",
+      {
+        "hl": [
+          "Articles"
+        ]
+      }
+    ],
+    "filterLabel": "Tag: school-management",
+    "posts": [
+      "/blog/school-management-software-buyers-checklist"
+    ]
+  },
+  "/blog/tag/school-software": {
+    "meta": {
+      "title": "School Software Articles | Novix Softwares",
+      "description": "Read articles about School Software from Novix Softwares, with practical guides on software, cloud and automation."
+    },
+    "heading": [
+      "School Software ",
+      " ",
+      " ",
+      {
+        "hl": [
+          "Articles"
+        ]
+      }
+    ],
+    "filterLabel": "Tag: school-software",
+    "posts": [
+      "/blog/school-management-software-buyers-checklist"
+    ]
+  },
+  "/blog/tag/software-buying-guide": {
+    "meta": {
+      "title": "Software Buying Guide Articles | Novix Softwares",
+      "description": "Read articles about Software Buying Guide from Novix Softwares, with practical guides on software, cloud and automation."
+    },
+    "heading": [
+      "Software Buying Guide ",
+      " ",
+      " ",
+      {
+        "hl": [
+          "Articles"
+        ]
+      }
+    ],
+    "filterLabel": "Tag: software-buying-guide",
+    "posts": [
+      "/blog/school-management-software-buyers-checklist"
     ]
   }
 }

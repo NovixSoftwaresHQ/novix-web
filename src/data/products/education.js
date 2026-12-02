@@ -20,7 +20,7 @@ export default {
       ],
       "description": "One cloud system for school admissions, fee collection, exams and report cards, bus tracking and messages to parents.",
       "whatsappLabel": "Talk on WhatsApp",
-      "whatsapp": "https://wa.me/918317020770?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20School%20Management%20System.",
+      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20School%20Management%20System.",
       "highlights": [
         "Admin, teacher & parent logins",
         "Android & iOS apps",
@@ -352,7 +352,7 @@ export default {
     "cta": {
       "title": "Ask to see the school software working",
       "text": "Ask for a free demo with no obligation. We will focus on the modules you care about and discuss changes, hosting options and timing.",
-      "whatsapp": "https://wa.me/918317020770?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20School%20Management%20System."
+      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20School%20Management%20System."
     }
   },
   "school-college-erp-software": {
@@ -374,7 +374,7 @@ export default {
       ],
       "description": "Choice-Based Credit System (CBCS), online fee payments, campus examinations and records for NAAC and NBA reporting.",
       "whatsappLabel": "Talk on WhatsApp",
-      "whatsapp": "https://wa.me/918317020770?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20School%20%26%20College%20ERP%20Software.",
+      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20School%20%26%20College%20ERP%20Software.",
       "highlights": [
         "Admin, teacher & parent logins",
         "Android & iOS apps",
@@ -706,7 +706,7 @@ export default {
     "cta": {
       "title": "Ask to see the college ERP working",
       "text": "Ask for a free demo with no obligation. We will focus on the modules you care about and discuss changes, hosting options and timing.",
-      "whatsapp": "https://wa.me/918317020770?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20School%20%26%20College%20ERP%20Software."
+      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20School%20%26%20College%20ERP%20Software."
     }
   },
   "e-learning-software": {
@@ -728,7 +728,7 @@ export default {
       ],
       "description": "Employee training and online academies with video courses, SCORM support, automated assessments and verifiable digital certificates.",
       "whatsappLabel": "Talk on WhatsApp",
-      "whatsapp": "https://wa.me/918317020770?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20LMS%20%26%20E-Learning%20Platform.",
+      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20LMS%20%26%20E-Learning%20Platform.",
       "highlights": [
         "Admin, teacher & parent logins",
         "Android & iOS apps",
@@ -1060,7 +1060,7 @@ export default {
     "cta": {
       "title": "Ask to see the learning platform working",
       "text": "Ask for a free demo with no obligation. We will focus on the modules you care about and discuss changes, hosting options and timing.",
-      "whatsapp": "https://wa.me/918317020770?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20LMS%20%26%20E-Learning%20Platform."
+      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20LMS%20%26%20E-Learning%20Platform."
     }
   },
   "omr-sheet-checker-software": {
@@ -1082,7 +1082,7 @@ export default {
       ],
       "description": "Mark large volumes of multiple-choice OMR sheets using ordinary office scanners, then produce merit lists, charts and SMS results automatically.",
       "whatsappLabel": "Talk on WhatsApp",
-      "whatsapp": "https://wa.me/918317020770?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20OMR%20Sheet%20Checker%20Software.",
+      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20OMR%20Sheet%20Checker%20Software.",
       "highlights": [
         "Admin, teacher & parent logins",
         "Android & iOS apps",
@@ -1413,7 +1413,7 @@ export default {
     "cta": {
       "title": "Ask to see the OMR software working",
       "text": "Ask for a free demo with no obligation. We will focus on the modules you care about and discuss changes, hosting options and timing.",
-      "whatsapp": "https://wa.me/918317020770?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20OMR%20Sheet%20Checker%20Software."
+      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20OMR%20Sheet%20Checker%20Software."
     }
   }
 }

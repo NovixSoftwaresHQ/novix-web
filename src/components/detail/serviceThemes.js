@@ -5,7 +5,7 @@ const wash = 'bg-gradient-to-b from-subtle to-transparent'
 const card = 'overflow-hidden rounded-card border border-edge bg-surface shadow-card'
 
 export const heroThemes = {
-  software: { layout: 'split', pattern: grid, frame: `${card} border-t-2 !border-t-primary`, panel: '' },
+  software: { layout: 'split', pattern: grid, frame: card, panel: '' },
   cloud: { layout: 'split', pattern: wash, frame: `${card} !rounded-panel`, panel: '' },
   web: { layout: 'split', pattern: dots, frame: card, chrome: 'browser', panel: '' },
   mobile: { layout: 'reversed', pattern: wash, frame: `${card} mx-auto w-full max-w-md !rounded-[40px] !border-4`, chrome: 'phone', panel: '' },

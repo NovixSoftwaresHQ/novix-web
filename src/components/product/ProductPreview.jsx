@@ -37,7 +37,7 @@ function Operations({ data }) {
           <div className="grid grid-cols-3 gap-2">
             {data.tiles.map((tile) => (
               <div key={tile} className="rounded-lg border border-edge p-2.5">
-                <span className="block truncate font-medium text-heading">{tile}</span>
+                <span className="block break-words font-medium leading-tight text-heading">{tile}</span>
                 <span className={`${bar} mt-2 w-4/5`} />
                 <span className={`${bar} mt-1.5 w-1/2`} />
               </div>
@@ -52,7 +52,7 @@ function Operations({ data }) {
             {data.rows.map((row) => (
               <li key={row.text} className="flex items-center gap-2 rounded-lg border border-edge px-2.5 py-2">
                 <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-primary" />
-                <span className="min-w-0 flex-1 truncate">{row.text}</span>
+                <span className="line-clamp-2 min-w-0 flex-1 break-words leading-snug">{row.text}</span>
                 <Chip tone={row.tone}>{row.status}</Chip>
               </li>
             ))}
@@ -74,7 +74,7 @@ function Note({ note }) {
   return (
     <div className="border-t border-edge bg-subtle px-4 py-3">
       <strong className="block text-heading">{note.title}</strong>
-      <span className="block truncate">{note.text}</span>
+      <span className="line-clamp-2 break-words">{note.text}</span>
     </div>
   )
 }

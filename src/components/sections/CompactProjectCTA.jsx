@@ -6,7 +6,7 @@ import Button from '../ui/Button.jsx'
 import SectionReveal from '../ui/SectionReveal.jsx'
 
 const linkClass =
-  'inline-flex items-center gap-1.5 rounded py-1.5 text-sm font-semibold text-heading underline-offset-4 transition-colors hover:text-primary hover:underline focus-visible:text-primary'
+  'inline-flex items-center gap-1.5 rounded py-2.5 text-sm font-semibold sm:py-1.5 text-heading underline-offset-4 transition-colors hover:text-primary hover:underline focus-visible:text-primary'
 
 /**
  * Compact closing call to action: one heading, one sentence, the enquiry button, other ways to reach us and what

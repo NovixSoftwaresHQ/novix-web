@@ -1,19 +1,11 @@
-import { createContext, useCallback, useContext, useEffect, useMemo, useSyncExternalStore } from 'react'
+import { createContext, useCallback, useContext, useMemo, useSyncExternalStore } from 'react'
 
 // Keep in sync with the pre-paint script in index.html.
 const STORAGE_KEY = 'novix-theme'
 const ThemeContext = createContext(null)
 
-function readSaved() {
-  try {
-    const value = localStorage.getItem(STORAGE_KEY)
-    return value === 'light' || value === 'dark' ? value : null
-  } catch {
-    return null // storage can be blocked (private mode, site settings)
-  }
-}
-
-// The <html> class is the source of truth: the pre-paint script sets it before React loads.
+// Light is the default (the device's dark-mode setting is ignored). The <html> class is the source of truth:
+// the pre-paint script in index.html adds `dark` only if the visitor saved that choice with the toggle.
 const listeners = new Set()
 const subscribe = (listener) => {
   listeners.add(listener)
@@ -34,14 +26,6 @@ function applyTheme(theme) {
 
 export function ThemeProvider({ children }) {
   const theme = useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot)
-
-  // Follow the OS setting until the visitor picks a theme explicitly.
-  useEffect(() => {
-    const query = window.matchMedia('(prefers-color-scheme: dark)')
-    const onChange = () => !readSaved() && applyTheme(query.matches ? 'dark' : 'light')
-    query.addEventListener('change', onChange)
-    return () => query.removeEventListener('change', onChange)
-  }, [])
 
   const toggleTheme = useCallback(() => {
     const next = getSnapshot() === 'dark' ? 'light' : 'dark'

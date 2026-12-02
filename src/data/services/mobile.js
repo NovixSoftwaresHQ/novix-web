@@ -270,7 +270,7 @@ export default {
     "cta": {
       "title": "Have an app idea to discuss?",
       "text": "Describe the idea, however early it is. We will help you choose what belongs in version one and what can come later.",
-      "whatsapp": "https://wa.me/918317020770"
+      "whatsapp": "https://wa.me/919026684201"
     }
   },
   "on-demand-delivery-app-development": {
@@ -541,7 +541,7 @@ export default {
     "cta": {
       "title": "Planning a delivery app?",
       "text": "Describe the idea, however early it is. We will help you choose what belongs in version one and what can come later.",
-      "whatsapp": "https://wa.me/918317020770"
+      "whatsapp": "https://wa.me/919026684201"
     }
   },
   "android-app-development-company": {
@@ -813,7 +813,7 @@ export default {
     "cta": {
       "title": "Thinking about Android app development?",
       "text": "Describe the idea, however early it is. We will help you choose what belongs in version one and what can come later.",
-      "whatsapp": "https://wa.me/918317020770"
+      "whatsapp": "https://wa.me/919026684201"
     }
   },
   "ios-app-development-company": {
@@ -1081,7 +1081,7 @@ export default {
     "cta": {
       "title": "Thinking about iOS app development?",
       "text": "Describe the idea, however early it is. We will help you choose what belongs in version one and what can come later.",
-      "whatsapp": "https://wa.me/918317020770"
+      "whatsapp": "https://wa.me/919026684201"
     }
   },
   "cross-platform-app-development": {
@@ -1352,7 +1352,7 @@ export default {
     "cta": {
       "title": "Thinking about cross-platform development?",
       "text": "Describe the idea, however early it is. We will help you choose what belongs in version one and what can come later.",
-      "whatsapp": "https://wa.me/918317020770"
+      "whatsapp": "https://wa.me/919026684201"
     }
   }
 }

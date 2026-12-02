@@ -66,6 +66,7 @@
 
   /* Keeps anchor targets and keyboard focus clear of the sticky header: one row, or two between phones and `wide`. */
   html { scroll-behavior: smooth; scroll-padding-top: 5.5rem; }
+  @media (max-width: 639px) { html { font-size: 93.75%; } }
   @media (min-width: 640px) { html { scroll-padding-top: 8.5rem; } }
   @media (min-width: 64rem) { html { scroll-padding-top: 5.5rem; } }
   body { @apply bg-page font-sans text-body antialiased; overflow-wrap: break-word; }
@@ -75,17 +76,18 @@
 }
 
 @layer components {
-  .container-page { @apply mx-auto w-full max-w-page px-5 sm:px-6 lg:px-8; }
-  .section { @apply py-14 lg:py-20; }
+  .container-page { @apply mx-auto w-full max-w-page px-6 lg:px-8; }
+  .section { @apply py-10 sm:py-14 lg:py-20; }
   .surface-alt { @apply bg-subtle; }
   .card { @apply rounded-card border border-edge bg-surface shadow-card; }
   .icon-tile { @apply grid h-10 w-10 shrink-0 place-items-center rounded-control border border-edge bg-tint text-primary; }
   .field {
-    @apply mt-1.5 w-full rounded-control border border-control-edge bg-surface px-3.5 py-2.5 text-sm text-heading
-      transition hover:border-body/60 focus:border-primary focus:outline-none focus:ring-4 focus:ring-primary/20
+    @apply mt-1.5 w-full rounded-control border border-control-edge bg-surface px-3 py-1.5 text-[16px] text-heading sm:px-3.5 sm:py-2.5 sm:text-sm
+      transition-colors hover:border-body/60 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20
       disabled:cursor-not-allowed disabled:bg-subtle disabled:opacity-70
       aria-[invalid=true]:border-danger aria-[invalid=true]:focus:ring-danger/20;
   }
+  textarea.field { @apply min-h-[4.75rem] resize-y leading-6 sm:min-h-[7rem]; }
   .field::placeholder { color: rgb(var(--body) / var(--placeholder-alpha)); }
 
   /* Heading weight and tracking; each template keeps its own sizes. */

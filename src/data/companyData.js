@@ -9,10 +9,9 @@ export const company = {
   hours: 'Monday–Saturday, 9:30 AM–7:30 PM IST',
   email: 'info@novixsoftwares.com',
   phones: [
-    { label: '+91 8317020770', href: 'tel:+918317020770' },
-    { label: '+91 9838485224', href: 'tel:+919838485224' },
+    { label: '+91 9026684201', href: 'tel:+919026684201' },
   ],
-  whatsapp: 'https://wa.me/918317020770',
+  whatsapp: 'https://wa.me/919026684201',
   // The old site linked only to the platform homepages. Add real profile URLs to show these links.
   socials: [
     { label: 'LinkedIn', href: null },

@@ -264,7 +264,7 @@ export default {
     "cta": {
       "title": "Ready to automate your marketing?",
       "text": "Describe your business and what you want marketing to achieve. We will look at your current position and recommend a first step.",
-      "whatsapp": "https://wa.me/918317020770"
+      "whatsapp": "https://wa.me/919026684201"
     }
   },
   "digital-marketing-agency-in-india": {
@@ -530,7 +530,7 @@ export default {
     "cta": {
       "title": "Ready to talk about your marketing?",
       "text": "Describe your business and what you want marketing to achieve. We will look at your current position and recommend a first step.",
-      "whatsapp": "https://wa.me/918317020770"
+      "whatsapp": "https://wa.me/919026684201"
     }
   },
   "best-seo-company-in-india": {
@@ -745,7 +745,7 @@ export default {
     "cta": {
       "title": "Want to grow with SEO?",
       "text": "Describe your business and what you want marketing to achieve. We will look at your current position and recommend a first step.",
-      "whatsapp": "https://wa.me/918317020770"
+      "whatsapp": "https://wa.me/919026684201"
     }
   },
   "ppc-services-agency-in-india": {
@@ -954,7 +954,7 @@ export default {
     "cta": {
       "title": "Want to grow with PPC?",
       "text": "Describe your business and what you want marketing to achieve. We will look at your current position and recommend a first step.",
-      "whatsapp": "https://wa.me/918317020770"
+      "whatsapp": "https://wa.me/919026684201"
     }
   },
   "social-media-marketing-agency": {
@@ -1221,7 +1221,7 @@ export default {
     "cta": {
       "title": "Ready to plan your social media?",
       "text": "Describe your business and what you want marketing to achieve. We will look at your current position and recommend a first step.",
-      "whatsapp": "https://wa.me/918317020770"
+      "whatsapp": "https://wa.me/919026684201"
     }
   },
   "social-media-marketing-packages": {
@@ -1488,7 +1488,7 @@ export default {
     "cta": {
       "title": "Ready to choose a social media package?",
       "text": "Describe your business and what you want marketing to achieve. We will look at your current position and recommend a first step.",
-      "whatsapp": "https://wa.me/918317020770"
+      "whatsapp": "https://wa.me/919026684201"
     }
   },
   "content-marketing-agency": {
@@ -1745,7 +1745,7 @@ export default {
     "cta": {
       "title": "Ready to plan your content?",
       "text": "Describe your business and what you want marketing to achieve. We will look at your current position and recommend a first step.",
-      "whatsapp": "https://wa.me/918317020770"
+      "whatsapp": "https://wa.me/919026684201"
     }
   },
   "content-writing-services": {
@@ -2010,7 +2010,7 @@ export default {
     "cta": {
       "title": "Ready to get your content written?",
       "text": "Describe your business and what you want marketing to achieve. We will look at your current position and recommend a first step.",
-      "whatsapp": "https://wa.me/918317020770"
+      "whatsapp": "https://wa.me/919026684201"
     }
   },
   "web-analytics-services": {
@@ -2275,7 +2275,7 @@ export default {
     "cta": {
       "title": "Ready to measure your website properly?",
       "text": "Describe your business and what you want marketing to achieve. We will look at your current position and recommend a first step.",
-      "whatsapp": "https://wa.me/918317020770"
+      "whatsapp": "https://wa.me/919026684201"
     }
   },
   "online-reputation-management-services": {
@@ -2533,7 +2533,7 @@ export default {
     "cta": {
       "title": "Ready to look after your online reputation?",
       "text": "Describe your business and what you want marketing to achieve. We will look at your current position and recommend a first step.",
-      "whatsapp": "https://wa.me/918317020770"
+      "whatsapp": "https://wa.me/919026684201"
     }
   },
   "conversion-rate-optimization-services": {
@@ -2789,7 +2789,7 @@ export default {
     "cta": {
       "title": "Ready to improve your conversion rate?",
       "text": "Describe your business and what you want marketing to achieve. We will look at your current position and recommend a first step.",
-      "whatsapp": "https://wa.me/918317020770"
+      "whatsapp": "https://wa.me/919026684201"
     }
   },
   "corporate-seo-agency-in-india": {
@@ -2997,7 +2997,7 @@ export default {
     "cta": {
       "title": "Ready to discuss corporate SEO?",
       "text": "Describe your business and what you want marketing to achieve. We will look at your current position and recommend a first step.",
-      "whatsapp": "https://wa.me/918317020770"
+      "whatsapp": "https://wa.me/919026684201"
     }
   },
   "local-seo-services-agency": {
@@ -3254,7 +3254,7 @@ export default {
     "cta": {
       "title": "Ready to improve your local search presence?",
       "text": "Describe your business and what you want marketing to achieve. We will look at your current position and recommend a first step.",
-      "whatsapp": "https://wa.me/918317020770"
+      "whatsapp": "https://wa.me/919026684201"
     }
   },
   "email-marketing-services": {
@@ -3511,7 +3511,7 @@ export default {
     "cta": {
       "title": "Ready to plan your email marketing?",
       "text": "Describe your business and what you want marketing to achieve. We will look at your current position and recommend a first step.",
-      "whatsapp": "https://wa.me/918317020770"
+      "whatsapp": "https://wa.me/919026684201"
     }
   }
 }

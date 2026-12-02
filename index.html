@@ -16,11 +16,11 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
     <script>
-      // Apply the saved or system theme before first paint (no flash). Keep the key in sync with ThemeContext.
+      // Light by default. Dark only if the visitor chose it with the toggle (saved). Applied before first paint (no flash). Keep the key in sync with ThemeContext.
       (function () {
         var saved = null
         try { saved = localStorage.getItem('novix-theme') } catch (e) {}
-        var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches
+        var dark = saved === 'dark'
         document.documentElement.classList.toggle('dark', dark)
         document.documentElement.style.colorScheme = dark ? 'dark' : 'light'
         document.querySelector('meta[name="theme-color"]').content = dark ? '#121212' : '#F7F5F0'

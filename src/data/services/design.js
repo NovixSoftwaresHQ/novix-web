@@ -263,7 +263,7 @@ export default {
     "cta": {
       "title": "Tell us about your website redesign",
       "text": "Tell us about the project and show us styles you like. We will answer with ideas, scope and timing.",
-      "whatsapp": "https://wa.me/918317020770"
+      "whatsapp": "https://wa.me/919026684201"
     }
   },
   "responsive-web-design-services": {
@@ -520,7 +520,7 @@ export default {
     "cta": {
       "title": "Tell us about your responsive design project",
       "text": "Tell us about the project and show us styles you like. We will answer with ideas, scope and timing.",
-      "whatsapp": "https://wa.me/918317020770"
+      "whatsapp": "https://wa.me/919026684201"
     }
   },
   "graphic-design-services": {
@@ -775,7 +775,7 @@ export default {
     "cta": {
       "title": "Tell us about your graphic design needs",
       "text": "Tell us about the project and show us styles you like. We will answer with ideas, scope and timing.",
-      "whatsapp": "https://wa.me/918317020770"
+      "whatsapp": "https://wa.me/919026684201"
     }
   },
   "logo-design-services": {
@@ -1040,7 +1040,7 @@ export default {
     "cta": {
       "title": "Tell us about the logo you need",
       "text": "Tell us about the project and show us styles you like. We will answer with ideas, scope and timing.",
-      "whatsapp": "https://wa.me/918317020770"
+      "whatsapp": "https://wa.me/919026684201"
     }
   },
   "custom-web-design-agency-in-india": {
@@ -1308,7 +1308,7 @@ export default {
     "cta": {
       "title": "Tell us about the website you want designed",
       "text": "Tell us about the project and show us styles you like. We will answer with ideas, scope and timing.",
-      "whatsapp": "https://wa.me/918317020770"
+      "whatsapp": "https://wa.me/919026684201"
     }
   },
   "product-design-services": {
@@ -1564,7 +1564,7 @@ export default {
     "cta": {
       "title": "Tell us about the product you are designing",
       "text": "Tell us about the project and show us styles you like. We will answer with ideas, scope and timing.",
-      "whatsapp": "https://wa.me/918317020770"
+      "whatsapp": "https://wa.me/919026684201"
     }
   },
   "mobile-app-ui-ux-design": {
@@ -1818,7 +1818,7 @@ export default {
     "cta": {
       "title": "Tell us about your app design needs",
       "text": "Tell us about the project and show us styles you like. We will answer with ideas, scope and timing.",
-      "whatsapp": "https://wa.me/918317020770"
+      "whatsapp": "https://wa.me/919026684201"
     }
   },
   "wireframing-prototyping-services": {
@@ -2065,7 +2065,7 @@ export default {
     "cta": {
       "title": "Tell us what you want to prototype",
       "text": "Tell us about the project and show us styles you like. We will answer with ideas, scope and timing.",
-      "whatsapp": "https://wa.me/918317020770"
+      "whatsapp": "https://wa.me/919026684201"
     }
   },
   "brand-identity-design-services": {
@@ -2312,7 +2312,7 @@ export default {
     "cta": {
       "title": "Tell us about the brand you want to build",
       "text": "Tell us about the project and show us styles you like. We will answer with ideas, scope and timing.",
-      "whatsapp": "https://wa.me/918317020770"
+      "whatsapp": "https://wa.me/919026684201"
     }
   }
 }
