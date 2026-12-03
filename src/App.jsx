@@ -12,7 +12,7 @@ import { pages } from './routes/routeTable.js'
 
 /**
  * /services/:slug and /products/:slug redirect to the canonical root-level URL.
- * On Netlify the same redirects are real 301s (see scripts/prerender.mjs); this covers in-app navigation.
+ * On the live site the server sends the same redirects as real 301s (server/app.mjs); this covers in-app navigation.
  */
 function CatalogAlias({ lookup }) {
   const { slug } = useParams()

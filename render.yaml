@@ -1,0 +1,30 @@
+# Render Blueprint: Render → New → Blueprint, pick this repository. See RENDER-SEO-LAUNCH.md.
+# One Node web service serves the prerendered pages (with real 404s, 301s and robots headers) and the
+# enquiry form's API, which emails each enquiry with Resend.
+services:
+  - type: web
+    name: novix-web
+    runtime: node
+    # Starter or above: the free plan sleeps after 15 idle minutes, and the next visitor (or crawler)
+    # then waits about a minute for the site to wake up.
+    plan: starter
+    region: singapore
+    # --include=dev: the build needs Vite, which is a dev dependency.
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /healthz
+    autoDeploy: true
+    envVars:
+      # Makes this a release build: indexable, with SITE_URL required. Pull request previews stay noindex.
+      - key: RELEASE
+        value: "1"
+      # Asked for when the Blueprint is created. Setting it is your confirmation of the production domain.
+      - key: SITE_URL
+        sync: false
+      - key: RESEND_API_KEY
+        sync: false
+      - key: ENQUIRY_TO
+        sync: false
+      - key: RESEND_FROM
+        sync: false
+      # Add REDIRECT_ALIASES=true in the dashboard only after the custom domain works over HTTPS.

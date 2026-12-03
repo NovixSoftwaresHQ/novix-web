@@ -1,4 +1,4 @@
-# On every push and pull request, GitHub runs the tests and a full build (the same one Netlify runs).
+# On every push and pull request, GitHub runs the tests and a full build (the same one Render runs).
 name: CI
 
 on:

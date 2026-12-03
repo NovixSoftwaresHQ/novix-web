@@ -3,7 +3,6 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import { archives } from '../src/data/archivesData.js'
 import { allRoutes } from '../src/data/siteRoutes.js'
-import { ENQUIRY_FIELDS, FORM_NAME } from '../src/lib/submitLead.js'
 import { resolveSiteEnv } from './site-env.mjs'
 
 const dist = fileURLToPath(new URL('../dist', import.meta.url))
@@ -21,14 +20,17 @@ const fileFor = (path) => (path === '/' ? 'index.html' : `${path.slice(1)}.html`
 
 // Every built page must belong to a route, so nothing is published by accident.
 const built = readdirSync(dist, { recursive: true }).filter((file) => file.endsWith('.html'))
-const expected = new Set([...routes.map(fileFor), '404.html', '__forms.html'])
+const expected = new Set([...routes.map(fileFor), '404.html'])
 for (const file of built) if (!expected.has(file)) fail(file, 'HTML file with no route')
 
-// Netlify learns the enquiry form from this file when it deploys, and drops any field the file does not list.
-const blueprint = built.includes('__forms.html') ? read('__forms.html') : ''
-if (!new RegExp(`<form name="${FORM_NAME}"[^>]*data-netlify="true"`).test(blueprint)) fail('__forms.html', `must declare the Netlify form "${FORM_NAME}"`)
-for (const field of ['form-name', ...ENQUIRY_FIELDS]) if (!blueprint.includes(`name="${field}"`)) fail('__forms.html', `does not list the field "${field}"`)
-if (!/<meta name="robots" content="noindex/.test(blueprint)) fail('__forms.html', 'must be noindex')
+// What the server (server/app.mjs) answers with: it must match this build.
+const routing = existsSync(`${dist}/.routing.json`) ? JSON.parse(read('.routing.json')) : null
+if (!routing) fail('.routing.json', 'missing')
+else {
+  if (routing.origin !== site.origin || routing.indexable !== site.indexable) fail('.routing.json', 'origin or indexing does not match this build')
+  if (routing.routes.length !== routes.length || routing.routes.some((path) => !known.has(path))) fail('.routing.json', 'routes do not match the route table')
+  for (const [from, to] of routing.redirects) if (!known.has(to) || known.has(from)) fail('.routing.json', `bad redirect ${from} -> ${to}`)
+}
 
 const seen = { title: new Map(), description: new Map() }
 const linked = new Set()
@@ -111,7 +113,6 @@ for (const url of listed) if (!wanted.includes(url)) fail('sitemap.xml', `should
 const robotsTxt = read('robots.txt')
 if (/^Disallow:\s*\/\s*$/m.test(robotsTxt)) fail('robots.txt', 'blocks the whole site')
 if (!robotsTxt.includes(`Sitemap: ${site.origin}/sitemap.xml`)) fail('robots.txt', 'sitemap line does not match the origin')
-if (existsSync(`${dist}/_headers`) === site.indexable) fail('_headers', site.indexable ? 'a release must not send X-Robots-Tag: noindex' : 'a non-release build must send X-Robots-Tag: noindex')
 if (!/<meta name="robots" content="noindex/.test(read('404.html'))) fail('404.html', 'must be noindex')
 if (/<link rel="canonical"/.test(read('404.html'))) fail('404.html', 'must not have a canonical URL')
 

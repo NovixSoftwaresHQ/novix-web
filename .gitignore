@@ -12,9 +12,6 @@ coverage/
 *.pem
 *.key
 
-# Netlify
-.netlify/
-
 # Logs
 *.log
 

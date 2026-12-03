@@ -1,5 +1,6 @@
 // Decides, from environment variables, which origin a build uses and whether it may be indexed.
-// A release build is Netlify's production context, or any build run with RELEASE=1.
+// A release build is one run with RELEASE=1 (render.yaml sets it for the production service), except on a
+// Render pull request preview (IS_PULL_REQUEST=true), which copies the service's variables.
 // Every other build is a development or preview build: it is marked noindex.
 import { PROPOSED_ORIGIN } from '../src/data/siteOrigin.js'
 
@@ -19,12 +20,12 @@ export function productionOrigin(value) {
   if (!host.includes('.') || /^[\d.]+$/.test(host) || host.startsWith('[') || /(^|\.)(localhost|local|test|invalid|example)$/.test(host) || /(^|\.)example\.(com|org|net)$/.test(host)) {
     throw new Error(`SITE_URL is not a public hostname: ${host}`)
   }
-  if (host.endsWith('.netlify.app')) throw new Error('SITE_URL must be the final domain, not a netlify.app address')
+  if (host.endsWith('.onrender.com')) throw new Error('SITE_URL must be the final domain, not an onrender.com address')
   return url.origin
 }
 
 export function resolveSiteEnv(env = process.env) {
-  const release = env.CONTEXT === 'production' || env.RELEASE === '1'
+  const release = env.RELEASE === '1' && env.IS_PULL_REQUEST !== 'true'
   const warnings = []
   let origin
   try {
@@ -43,7 +44,6 @@ export function resolveSiteEnv(env = process.env) {
     release,
     indexable: release,
     redirectAliases: release && env.REDIRECT_ALIASES === 'true',
-    netlifySiteName: env.SITE_NAME || '',
     warnings,
   }
 }

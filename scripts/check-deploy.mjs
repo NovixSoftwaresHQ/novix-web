@@ -1,6 +1,6 @@
-// Verifies a deployed copy over HTTP.
-//   npm run check:deploy -- https://deploy-preview-1--your-site.netlify.app            (expects noindex)
-//   SITE_URL=https://your-domain npm run check:deploy -- https://your-domain --production
+// Verifies a deployed copy over HTTP. It sends no enquiry: the form API is only checked with a request it refuses.
+//   npm run check:deploy -- https://novix-web-pr-3.onrender.com                  (a preview: expects noindex)
+//   SITE_URL=https://your-domain RENDER_HOST=novix-web.onrender.com npm run check:deploy -- https://your-domain --production
 import { archives } from '../src/data/archivesData.js'
 import { company } from '../src/data/companyData.js'
 import { products } from '../src/data/productCatalog.js'
@@ -44,7 +44,7 @@ const checks = allRoutes.map(({ path }) => () =>
     return null
   }),
 )
-for (const path of ['/this-page-does-not-exist', '/services/not-a-service', '/blog/tag/not-a-tag', '/api/submit_form.php']) {
+for (const path of ['/this-page-does-not-exist', '/services/not-a-service', '/blog/tag/not-a-tag', '/api/submit_form.php', '/404', '/index', '/.routing.json']) {
   checks.push(() =>
     expect(path, (response, body) => (response.status !== 404 ? `expected 404, got ${response.status}` : body.includes('Page not found') ? null : '404 without the not-found page')),
   )
@@ -58,6 +58,24 @@ for (const [group, entries] of [['services', services], ['products', products]])
     )
   }
 }
+// One URL per page: a trailing slash or .html moves to the clean URL.
+for (const [from, to] of [['/about/', '/about'], ['/about.html', '/about'], ['/index.html', '/']]) {
+  checks.push(() =>
+    expect(from, (r) => (r.status === 301 && r.headers.get('location') === to ? null : `expected 301 to ${to}, got ${r.status} ${r.headers.get('location') ?? ''}`)),
+  )
+}
+// The enquiry API is live (an empty enquiry is refused without sending anything) and refuses other methods.
+checks.push(async () => {
+  try {
+    const response = await fetch(`${base}/api/enquiry`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{}', signal: AbortSignal.timeout(20000) })
+    const body = await response.json().catch(() => null)
+    if (response.status !== 400 || body?.error !== 'invalid') failures.push(`POST /api/enquiry: expected 400 invalid, got ${response.status}`)
+  } catch (error) {
+    failures.push(`POST /api/enquiry: ${error.message}`)
+  }
+})
+checks.push(() => expect('/api/enquiry', (r) => (r.status === 405 ? null : `GET: expected 405, got ${r.status}`)))
+checks.push(() => expect('/healthz', (r) => (r.status === 200 ? null : `expected 200, got ${r.status}`)))
 for (const path of ['/sitemap.xml', '/robots.txt', '/uploads/og-image.jpg', '/uploads/logo.png', '/favicon.svg']) {
   checks.push(() => expect(path, (r) => (r.status === 200 && !r.headers.get('content-type')?.includes('text/html') ? null : `status ${r.status} ${r.headers.get('content-type')}`)))
 }
@@ -72,7 +90,7 @@ if (production) {
   // Alternate hosts must redirect to the same path on the production origin.
   const { hostname } = new URL(origin)
   const other = hostname.startsWith('www.') ? hostname.slice(4) : `www.${hostname}`
-  for (const url of [`http://${hostname}/about`, `https://${other}/about`, ...(process.env.NETLIFY_HOST ? [`https://${process.env.NETLIFY_HOST}/about`] : [])]) {
+  for (const url of [`http://${hostname}/about`, `https://${other}/about`, ...(process.env.RENDER_HOST ? [`https://${process.env.RENDER_HOST}/about`] : [])]) {
     checks.push(() =>
       expect(url, (r) => ([301, 308].includes(r.status) && r.headers.get('location') === `${origin}/about` ? null : `expected a permanent redirect to ${origin}/about, got ${r.status} ${r.headers.get('location') ?? ''}`)),
     )

@@ -8,25 +8,30 @@ React, React Router, Tailwind CSS 3, Framer Motion and Lucide, built with Vite.
 
 ```bash
 npm install
-npm run dev       # local development
-npm run build     # app build, one prerendered HTML file per route, sitemap/robots/redirects, then SEO checks (noindex unless a release)
-npm test          # SEO, release-gate, enquiry form, mascot (incl. the robot's reactions) and testimonial tests
-npm run preview   # quick look only: it does not reproduce Netlify's 404s or redirects
+cp .env.example .env   # then fill in the Resend settings so the form can send (never commit .env)
+npm run dev       # local development; the enquiry form works too, using the Resend settings in .env
+npm run build     # app build, one prerendered HTML file per route, sitemap/robots/llms.txt, SEO checks (noindex unless a release), compression
+npm start         # the production server on http://localhost:3000, exactly as Render runs it (404s, 301s, headers, form API)
+npm test          # SEO, release-gate, server, enquiry API, mascot (incl. the robot's reactions) and testimonial tests
+npm run preview   # quick look only: it has no 404s, redirects or form API; use npm start
 npm run test:mascot   # Node's test runner: robot arrival rules and where it may walk, pointer-follow math, testimonial filter
 ```
 
 GitHub runs `npm test` and `npm run build` on every push to `main` and on pull requests (`.github/workflows/ci.yml`).
 
-## Deploy to Netlify
+## Deploy to Render
 
-Follow **`NETLIFY-SEO-LAUNCH.md`**. It lists the build settings, environment variables, dashboard steps, deploy checks and open launch blockers. In short:
+Follow **`RENDER-SEO-LAUNCH.md`**. It lists the service settings, environment variables, Resend and domain steps, deploy checks and open launch blockers. In short:
 
-- Production builds fail unless `SITE_URL` holds the confirmed domain. All other builds are `noindex`.
-- **Enquiries go to Netlify Forms** (form name `enquiry`). `public/__forms.html` declares the form so Netlify finds it when it deploys, and `lib/submitLead.js` sends to it. Fields: `email, message, name, phone, service, topic, context, page`, plus the hidden spam trap `bot-field`. Only `email` and `message` are required, so the others can arrive empty. **A new field must be added to both files** (Netlify silently drops undeclared fields; the build fails if they differ). The form says "received" only when Netlify accepts it. On `npm run dev` or any other plain server it says "not sent", because only Netlify can receive it.
+- **One Node web service** (`render.yaml`, created as a Render Blueprint) builds the site and runs `server/index.mjs`. The server sends each prerendered page at its clean URL, real 404s, the 301s, caching and robots headers, and the enquiry API. Use the Starter plan or above: the free plan sleeps when idle.
+- A build is a release only with `RELEASE=1` (set in `render.yaml`) and a valid `SITE_URL`; it fails without `SITE_URL`. Every other build, including Render pull request previews, is `noindex`.
+- **Enquiries are emailed with [Resend](https://resend.com).** `lib/submitLead.js` posts JSON to `/api/enquiry`; `server/enquiry.mjs` checks it with the same rules as the form (`lib/enquiry.js`) and sends one email to `ENQUIRY_TO`, with the visitor's address as reply-to. Fields: `email, message, name, phone, service, topic, context, page`, plus the hidden spam trap `bot-field`. Only `email` and `message` are required. A new field goes in `ENQUIRY_FIELDS` and `asText` in `lib/enquiry.js`. The form says "received" only when Resend accepts the email; otherwise it says "not sent" and offers email or WhatsApp.
+- **The Resend key (`RESEND_API_KEY`) is a secret:** only in Render's environment variables and your local `.env`. It is read on the server and never reaches the browser.
+- `RESEND_FROM` must be on a domain verified in Resend. Until it is set, Resend's test sender is used, which only delivers to your own Resend account's address.
 
 ## How prerendering and metadata work
 
-`scripts/prerender.mjs` renders every route with `src/entry-server.jsx` and writes flat files (`dist/about.html`), plus `404.html`, `sitemap.xml`, `robots.txt`, `_redirects` and, for non-release builds, `_headers`. `scripts/verify-dist.mjs` then fails the build on duplicate or missing titles, canonicals or headings, wrong robots tags, broken or orphaned internal links, a wrong sitemap or invalid structured data.
+`scripts/prerender.mjs` renders every route with `src/entry-server.jsx` and writes flat files (`dist/about.html`), plus `404.html`, `sitemap.xml`, `robots.txt`, `llms.txt` and `.routing.json` (routes, redirects and indexing, read by the server). `scripts/verify-dist.mjs` then fails the build on duplicate or missing titles, canonicals or headings, wrong robots tags, broken or orphaned internal links, a wrong sitemap or invalid structured data. `scripts/compress-dist.mjs` writes Brotli and gzip copies for the server to send.
 
 Each page passes its title, description, breadcrumbs and FAQs to `usePageMeta`. `src/seo/head.js` builds the canonical URL, robots tag, social tags and JSON-LD from them, for both the prerendered HTML and in-app navigation. A new page needs no separate SEO entry. The sitemap lists every route that is not marked `noindex`.
 
@@ -50,7 +55,7 @@ Follows the 26 Nov 2026 colour and motion brief.
 - **Breakpoints:** where a layout must respect large browser text, use the plugin variants `fit-xs` (20rem), `fit-sm` (22.5rem), `fit-md` (40rem) and `wide` (64rem) from `tailwind.config.js`. **Never add rem sizes to `screens` or write `min-[…rem]` classes**: Tailwind then silently drops every `min-*` and `max-*` class (it only prints a warning during the build). Tailwind writes plugin variants before `sm:`/`lg:`, so don't set the same property with both on one element. After changing `tailwind.config.js`, restart `npm run dev`.
 - **Home:** hero with real portfolio screenshots (WebP copies in `public/portfolio/thumbs/`) and a trust strip, four service cards, two featured projects (`selectedWork` in `homeData.js`; describe only what is visible on the live site), three ready-made products, the four-stage process (`processData.js`, shared with About and `/services`), four FAQs and the closing call to action. Industries and technology moved to `/services`; articles are on `/blog`.
 - **About:** introduction with the new headline, "Our approach", "Who you will talk to", "Working with us", then the same closing call to action as Home.
-- **Enquiries:** every button that opens the form says **"Discuss your project"** and the form's button says **"Send enquiry"** (`companyData.js`). Required: email and project summary. Success shows only when Netlify accepts it; otherwise the visitor keeps what they typed and is offered email or WhatsApp. `context` tells you which button was used. On service pages with their own form, the hero button scrolls to it.
+- **Enquiries:** every button that opens the form says **"Discuss your project"** and the form's button says **"Send enquiry"** (`companyData.js`). Required: email and project summary. Success shows only when Resend accepts the email; otherwise the visitor keeps what they typed and is offered email or WhatsApp. `context` tells you which button was used. On service pages with their own form, the hero button scrolls to it.
 - **About illustration** (`about/SoftwareBuildIllustration`) plays once for 3 seconds when in view; its captions are the three principles.
 - **Contact:** `contact/ContactIntro`, `ContactDetails`, `ContactMethodRow`. The details panel is rendered twice and shown once, so reading and keyboard order match the layout. Edit it in one place.
 - `PageHero compact` trims bottom padding; `DetailSection` accepts `className`.
@@ -127,7 +132,7 @@ A new article or tag also needs a route entry in `contentRoutes.js` or `archives
 ## Routing
 
 Root-level URLs (for example `/cloud-migration-services`) are canonical.
-`/services/:slug` and `/products/:slug` redirect to them (301 on Netlify).
+`/services/:slug` and `/products/:slug` redirect to them (301 from the server, `server/app.mjs`). So do `/about/` and `/about.html`.
 `/enterprise-software-development` uses the service template although the Products menu links to it.
 
 The route table and `preloadRoute` are in `src/routes/routeTable.js`, and the on-demand pages are declared in `src/routes/lazyPages.js`. **Export only the `App` component from `App.jsx`.** If it exports anything else, the dev server cannot update it in place, and saving content files reloads the whole page (which happened until 27 Nov 2026). Some saves still reload it (`index.html`, `main.jsx`, the Vite config and the files it imports); in development only, `src/lib/keepReadingPosition.js` then puts you back where you were reading.
@@ -139,7 +144,7 @@ The route table and `preloadRoute` are in `src/routes/routeTable.js`, and the on
 - After launch, submit the sitemap in Google Search Console and watch for crawl errors.
 - Confirm the number +91 9026684201 is on WhatsApp. It is the only phone number on the site.
 - Address: add the building or floor details and PIN code (`companyData.js`).
-- **Netlify Forms:** before the first deploy, open **Forms** in Netlify and choose **Enable form detection** (if you turn it on later, deploy again). Then send one test enquiry from the live site, check it appears under Forms → `enquiry`, and add an email notification for new submissions. Netlify stores the enquiries, so the privacy policy should say so.
+- **Enquiry email:** verify `novixsoftwares.com` in Resend, set `RESEND_FROM`, then send one test enquiry from the live site and check it arrives and that Reply goes to the visitor. Resend and Render process the enquiries, so the privacy policy should say so.
 - Check the compliance, performance, guarantee, support and ranking claims carried over from the old website (the detailed list, `CONTENT_REVIEW.md`, is kept outside this repository).
 - The testimonial section is hidden because there are no approved Novix Softwares testimonials yet. The nine from the previous brand are kept unedited outside this repository; none counts as a Novix endorsement without new approval. See "Testimonials" above.
 - **The film on the AI pages: confirm you may use it** before publishing. Pirelli logos are clearly visible on the trackside, and its opening line ("Nobody asked me to make this ad") suggests it was made unprompted. That includes permission from anyone a realistic character is based on.
@@ -162,7 +167,7 @@ src/
                 services/ (7 files), products/ (4 files),
                 testimonialsData, testimonials.sample (development only)
   hooks/        useDialog, useReveal, usePageMeta, useMediaQuery
-  lib/          submitLead, focusMain, navState, lazyPage, keepReadingPosition (development only),
+  lib/          enquiry (form rules shared with the server), submitLead, focusMain, navState, lazyPage, keepReadingPosition (development only),
                 mascot/ (robotController, space, follow, reactions, animationOwner)
   routes/       routeTable (pages and preloadRoute), lazyPages
   components/
@@ -180,9 +185,10 @@ src/
     sections/   HeroSection, ServicesOverview, SelectedWork, ReadyMadeProducts, ProcessTimeline,
                 TestimonialsSection, TestimonialCard, FAQAccordion, CTABanner, CompactProjectCTA
   pages/
+server/         index (starts the server), app (pages, 404s, 301s, headers), enquiry (form API, Resend)
 public/mascot/  character file, still poster, attribution
 public/videos/  the film on the AI pages, its poster and menu picture
 public/portfolio/thumbs/  WebP copies of the screenshots used on Home
 design-source/  mascot/ (unmodified original and change notes; not published)
-tests/          robot controller, walking space, pointer follow, robot reactions, testimonial filter, SEO
+tests/          robot controller, walking space, pointer follow, robot reactions, testimonial filter, SEO, server, enquiry API
 ```

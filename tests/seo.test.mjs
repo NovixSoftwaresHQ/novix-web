@@ -4,20 +4,22 @@ import { productionOrigin, resolveSiteEnv } from '../scripts/site-env.mjs'
 import { buildHead } from '../src/seo/head.js'
 
 test('a release build is blocked without a valid production origin', () => {
-  for (const SITE_URL of [undefined, '', 'novix', 'http://novix.in', 'https://localhost', 'https://site.netlify.app', 'https://example.com', 'https://novix.in/path', 'https://127.0.0.1']) {
-    assert.throws(() => resolveSiteEnv({ CONTEXT: 'production', SITE_URL }), /Release blocked/, String(SITE_URL))
+  for (const SITE_URL of [undefined, '', 'novix', 'http://novix.in', 'https://localhost', 'https://novix-web.onrender.com', 'https://example.com', 'https://novix.in/path', 'https://127.0.0.1']) {
     assert.throws(() => resolveSiteEnv({ RELEASE: '1', SITE_URL }), /Release blocked/, String(SITE_URL))
   }
   assert.equal(productionOrigin('https://novix.in/'), 'https://novix.in')
 })
 
-test('only a release build may be indexed', () => {
+test('only a release build may be indexed, and never a Render pull request preview', () => {
   const SITE_URL = 'https://novix.in'
-  for (const CONTEXT of [undefined, 'deploy-preview', 'branch-deploy', 'dev']) {
-    assert.equal(resolveSiteEnv({ CONTEXT, SITE_URL }).indexable, false)
-    assert.equal(resolveSiteEnv({ CONTEXT, SITE_URL, REDIRECT_ALIASES: 'true' }).redirectAliases, false)
+  for (const env of [{}, { RELEASE: '0' }, { RELEASE: 'true' }, { RELEASE: '1', IS_PULL_REQUEST: 'true' }, { CONTEXT: 'production' }]) {
+    assert.equal(resolveSiteEnv({ ...env, SITE_URL }).indexable, false, JSON.stringify(env))
+    assert.equal(resolveSiteEnv({ ...env, SITE_URL, REDIRECT_ALIASES: 'true' }).redirectAliases, false, JSON.stringify(env))
   }
-  assert.equal(resolveSiteEnv({ CONTEXT: 'production', SITE_URL }).indexable, true)
+  // A preview does not get the service's secret-style variables, SITE_URL included: it must still build.
+  assert.equal(resolveSiteEnv({ RELEASE: '1', IS_PULL_REQUEST: 'true' }).release, false)
+  assert.equal(resolveSiteEnv({ RELEASE: '1', IS_PULL_REQUEST: 'false', SITE_URL }).indexable, true)
+  assert.equal(resolveSiteEnv({ RELEASE: '1', SITE_URL, REDIRECT_ALIASES: 'true' }).redirectAliases, true)
 })
 
 const robots = (head) => head.metas.find(([, name]) => name === 'robots')[2]

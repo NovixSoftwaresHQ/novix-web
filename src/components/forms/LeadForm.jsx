@@ -1,27 +1,27 @@
 import { CheckCircle2, Mail, MessageCircle } from 'lucide-react'
 import { useEffect, useId, useRef, useState } from 'react'
 import { afterEnquiry, company, enquiryLabel, sendLabel, serviceOptions, unsureOption } from '../../data/companyData.js'
+import { REQUIRED, checks, maxLengthOf } from '../../lib/enquiry.js'
 import { fallbackLinks, submitLead } from '../../lib/submitLead.js'
 import Button from '../ui/Button.jsx'
 
-// Only what is needed to reply and start the conversation is required. Order here is the order on screen.
+// Only what is needed to reply and start the conversation is required (REQUIRED, lib/enquiry.js). Order here is the order on screen.
 const FIELDS = ['name', 'email', 'phone', 'service', 'message']
-const REQUIRED = ['email', 'message']
 
-// `check` runs on any filled value; `empty` applies to required fields only.
+// The checks are shared with the server (lib/enquiry.js); `empty` applies to required fields only.
 const rules = {
   email: {
     empty: 'Enter your email address so we can reply.',
     invalid: 'Enter a complete email address, like name@company.com.',
-    check: (v) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()),
+    check: checks.email,
   },
   message: {
     empty: 'Add a short summary of your project.',
     invalid: 'Add a little more detail (at least 10 characters).',
-    check: (v) => v.trim().length >= 10,
+    check: checks.message,
   },
-  name: { invalid: 'Enter at least 2 characters, or leave this empty.', check: (v) => v.trim().length >= 2 },
-  phone: { invalid: 'Enter a phone number with 10 to 15 digits, or leave this empty.', check: (v) => /^\+?\d{10,15}$/.test(v.replace(/[\s()-]/g, '')) },
+  name: { invalid: 'Enter at least 2 characters, or leave this empty.', check: checks.name },
+  phone: { invalid: 'Enter a phone number with 10 to 15 digits, or leave this empty.', check: checks.phone },
   service: { check: () => true },
 }
 
@@ -104,6 +104,7 @@ export default function LeadForm({
     'aria-invalid': Boolean(errors[name]),
     'aria-describedby': errors[name] ? `${uid}-${name}-error` : undefined,
     className: 'field',
+    ...(name !== 'service' && { maxLength: maxLengthOf(name) }),
   })
   const field = (name, label) => ({ id: `${uid}-${name}`, label, required: REQUIRED.includes(name), error: errors[name] })
   const links = fallbackLinks({ ...values, topic })
@@ -146,7 +147,7 @@ export default function LeadForm({
         </Field>
       </div>
 
-      {/* Netlify's spam trap: people never see it, so only a bot that fills in every field gives itself away. */}
+      {/* Spam trap: people never see it, so only a bot that fills in every field gives itself away. The server drops those. */}
       <div hidden>
         <label>
           Leave this empty <input name="bot-field" tabIndex={-1} autoComplete="off" />
