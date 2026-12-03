@@ -5,9 +5,10 @@ services:
   - type: web
     name: novix-web
     runtime: node
-    # Starter or above: the free plan sleeps after 15 idle minutes, and the next visitor (or crawler)
-    # then waits about a minute for the site to wake up.
-    plan: starter
+    # Free for now (owner's choice, no card needed). It sleeps after 15 idle minutes, and the next visitor
+    # (or crawler) then waits about a minute for the site to wake up. To upgrade, change this to starter
+    # and push: a plan changed only in the dashboard can be set back by the next Blueprint sync.
+    plan: free
     region: singapore
     # --include=dev: the build needs Vite, which is a dev dependency.
     buildCommand: npm ci --include=dev && npm run build

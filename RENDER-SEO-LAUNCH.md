@@ -28,7 +28,7 @@ One **Node web service** (`render.yaml`) builds the site and then runs `server/i
 | Build command | `npm ci --include=dev && npm run build` | `render.yaml` |
 | Start command | `npm start` | `render.yaml` |
 | Node | 24 | `.nvmrc`, which Render reads |
-| Plan | Starter or above | `render.yaml`. The free plan sleeps after 15 idle minutes, and the next visitor or crawler then waits about a minute |
+| Plan | Free for now; Starter or above for launch | `render.yaml`. The free plan sleeps after 15 idle minutes, and the next visitor or crawler then waits about a minute. Upgrade by editing `plan` in `render.yaml`, not only in the dashboard |
 | Region | Singapore (closest to India) | `render.yaml` |
 
 **Do not use a Render Static Site** for this project: it cannot run the enquiry API, and the Resend key must never be in the browser.
