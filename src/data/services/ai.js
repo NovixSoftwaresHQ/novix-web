@@ -272,7 +272,7 @@ export default {
     "cta": {
       "title": "Exploring workflow automation?",
       "text": "Describe the task or process that is causing trouble. We will propose a small pilot so you can judge its value before committing further.",
-      "whatsapp": "https://wa.me/919026684201"
+      "whatsapp": "https://wa.me/919289121807"
     }
   },
   "custom-ai-software-development": {
@@ -570,7 +570,7 @@ export default {
     "cta": {
       "title": "Exploring custom AI software?",
       "text": "Describe the task or process that is causing trouble. We will propose a small pilot so you can judge its value before committing further.",
-      "whatsapp": "https://wa.me/919026684201"
+      "whatsapp": "https://wa.me/919289121807"
     }
   },
   "ai-website-integration-services": {
@@ -869,7 +869,7 @@ export default {
     "cta": {
       "title": "Exploring AI website integration?",
       "text": "Describe the task or process that is causing trouble. We will propose a small pilot so you can judge its value before committing further.",
-      "whatsapp": "https://wa.me/919026684201"
+      "whatsapp": "https://wa.me/919289121807"
     },
     "video": {
       "src": "/videos/ai-automation.mp4",
@@ -1152,7 +1152,7 @@ export default {
     "cta": {
       "title": "Exploring AI and machine learning?",
       "text": "Describe the task or process that is causing trouble. We will propose a small pilot so you can judge its value before committing further.",
-      "whatsapp": "https://wa.me/919026684201"
+      "whatsapp": "https://wa.me/919289121807"
     },
     "video": {
       "src": "/videos/ai-automation.mp4",
@@ -1434,7 +1434,7 @@ export default {
     "cta": {
       "title": "Exploring an AI chatbot?",
       "text": "Describe the task or process that is causing trouble. We will propose a small pilot so you can judge its value before committing further.",
-      "whatsapp": "https://wa.me/919026684201"
+      "whatsapp": "https://wa.me/919289121807"
     }
   },
   "ai-agent-development-services": {
@@ -1705,7 +1705,7 @@ export default {
     "cta": {
       "title": "Exploring AI agents?",
       "text": "Describe the task or process that is causing trouble. We will propose a small pilot so you can judge its value before committing further.",
-      "whatsapp": "https://wa.me/919026684201"
+      "whatsapp": "https://wa.me/919289121807"
     }
   },
   "demand-forecasting-ai-software": {
@@ -1975,7 +1975,7 @@ export default {
     "cta": {
       "title": "Exploring demand forecasting?",
       "text": "Describe the task or process that is causing trouble. We will propose a small pilot so you can judge its value before committing further.",
-      "whatsapp": "https://wa.me/919026684201"
+      "whatsapp": "https://wa.me/919289121807"
     }
   },
   "fraud-detection-software-solutions": {
@@ -2244,7 +2244,7 @@ export default {
     "cta": {
       "title": "Exploring fraud detection?",
       "text": "Describe the task or process that is causing trouble. We will propose a small pilot so you can judge its value before committing further.",
-      "whatsapp": "https://wa.me/919026684201"
+      "whatsapp": "https://wa.me/919289121807"
     }
   },
   "robotic-process-automation-solutions": {
@@ -2512,7 +2512,7 @@ export default {
     "cta": {
       "title": "Exploring RPA?",
       "text": "Describe the task or process that is causing trouble. We will propose a small pilot so you can judge its value before committing further.",
-      "whatsapp": "https://wa.me/919026684201"
+      "whatsapp": "https://wa.me/919289121807"
     }
   },
   "generative-ai-integration-services": {
@@ -2784,7 +2784,7 @@ export default {
     "cta": {
       "title": "Exploring generative AI?",
       "text": "Describe the task or process that is causing trouble. We will propose a small pilot so you can judge its value before committing further.",
-      "whatsapp": "https://wa.me/919026684201"
+      "whatsapp": "https://wa.me/919289121807"
     }
   },
   "data-analytics-solutions": {
@@ -3054,7 +3054,7 @@ export default {
     "cta": {
       "title": "Exploring data analytics?",
       "text": "Describe the task or process that is causing trouble. We will propose a small pilot so you can judge its value before committing further.",
-      "whatsapp": "https://wa.me/919026684201"
+      "whatsapp": "https://wa.me/919289121807"
     }
   }
 }

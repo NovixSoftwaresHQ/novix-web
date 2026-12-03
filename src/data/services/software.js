@@ -269,7 +269,7 @@ export default {
     "cta": {
       "title": "Have a custom software project in mind?",
       "text": "Explain the problem you want solved or the product you have in mind. We will help define the scope and recommend the simplest route.",
-      "whatsapp": "https://wa.me/919026684201"
+      "whatsapp": "https://wa.me/919289121807"
     }
   },
   "digital-transformation-services": {
@@ -541,7 +541,7 @@ export default {
     "cta": {
       "title": "Ready to plan your digital transformation?",
       "text": "Explain the problem you want solved or the product you have in mind. We will help define the scope and recommend the simplest route.",
-      "whatsapp": "https://wa.me/919026684201"
+      "whatsapp": "https://wa.me/919289121807"
     }
   },
   "legacy-system-modernisation-services": {
@@ -813,7 +813,7 @@ export default {
     "cta": {
       "title": "Ready to update your old system?",
       "text": "Explain the problem you want solved or the product you have in mind. We will help define the scope and recommend the simplest route.",
-      "whatsapp": "https://wa.me/919026684201"
+      "whatsapp": "https://wa.me/919289121807"
     }
   },
   "technology-audit-roadmap-services": {
@@ -1084,7 +1084,7 @@ export default {
     "cta": {
       "title": "Ready to arrange a technology audit?",
       "text": "Explain the problem you want solved or the product you have in mind. We will help define the scope and recommend the simplest route.",
-      "whatsapp": "https://wa.me/919026684201"
+      "whatsapp": "https://wa.me/919289121807"
     }
   },
   "hire-dedicated-developers": {
@@ -1362,7 +1362,7 @@ export default {
     "cta": {
       "title": "Ready to build your dedicated team?",
       "text": "Explain the problem you want solved or the product you have in mind. We will help define the scope and recommend the simplest route.",
-      "whatsapp": "https://wa.me/919026684201"
+      "whatsapp": "https://wa.me/919289121807"
     }
   },
   "saas-application-development": {
@@ -1632,7 +1632,7 @@ export default {
     "cta": {
       "title": "Ready to discuss your SaaS idea?",
       "text": "Explain the problem you want solved or the product you have in mind. We will help define the scope and recommend the simplest route.",
-      "whatsapp": "https://wa.me/919026684201"
+      "whatsapp": "https://wa.me/919289121807"
     }
   },
   "subscription-management-software-development": {
@@ -1898,7 +1898,7 @@ export default {
     "cta": {
       "title": "Ready to plan your subscription billing?",
       "text": "Explain the problem you want solved or the product you have in mind. We will help define the scope and recommend the simplest route.",
-      "whatsapp": "https://wa.me/919026684201"
+      "whatsapp": "https://wa.me/919289121807"
     }
   },
   "enterprise-software-development": {
@@ -2170,7 +2170,7 @@ export default {
     "cta": {
       "title": "Ready to discuss your enterprise system?",
       "text": "Explain the problem you want solved or the product you have in mind. We will help define the scope and recommend the simplest route.",
-      "whatsapp": "https://wa.me/919026684201"
+      "whatsapp": "https://wa.me/919289121807"
     }
   },
   "enterprise-erp-systems-in-india": {
@@ -2445,7 +2445,7 @@ export default {
     "cta": {
       "title": "Planning an ERP system?",
       "text": "Explain the problem you want solved or the product you have in mind. We will help define the scope and recommend the simplest route.",
-      "whatsapp": "https://wa.me/919026684201"
+      "whatsapp": "https://wa.me/919289121807"
     }
   },
   "custom-crm-development-in-india": {
@@ -2717,7 +2717,7 @@ export default {
     "cta": {
       "title": "Planning a CRM for your team?",
       "text": "Explain the problem you want solved or the product you have in mind. We will help define the scope and recommend the simplest route.",
-      "whatsapp": "https://wa.me/919026684201"
+      "whatsapp": "https://wa.me/919289121807"
     }
   },
   "api-development-integration": {
@@ -2989,7 +2989,7 @@ export default {
     "cta": {
       "title": "Ready to connect your systems?",
       "text": "Explain the problem you want solved or the product you have in mind. We will help define the scope and recommend the simplest route.",
-      "whatsapp": "https://wa.me/919026684201"
+      "whatsapp": "https://wa.me/919289121807"
     }
   }
 }

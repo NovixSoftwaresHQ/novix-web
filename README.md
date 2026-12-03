@@ -142,7 +142,7 @@ The route table and `preloadRoute` are in `src/routes/routeTable.js`, and the on
 - **Privacy policy and Terms: get them reviewed.** Only the company name, domain and contact details were changed. Confirm the registered legal name of Novix Softwares (the policy names it as "Data Fiduciary" and the Terms refer to its registered office), then set a new "Last updated" date. The text also describes the previous system: this app sets no session or anti-CSRF cookie (section 4), collects no company name or budget and has no newsletter or careers form (section 2). IP logging and the admin area (sections 2 and 7) depend on your backend. The browser requests fonts from Google and blog images from Unsplash.
 - Confirm the opening hours (pages say 9:30 AM–7:30 PM; the previous site's markup said 09:00–19:00). Hours and address are left out of structured data until confirmed.
 - After launch, submit the sitemap in Google Search Console and watch for crawl errors.
-- Confirm the number +91 9026684201 is on WhatsApp. It is the only phone number on the site.
+- Confirm the number +91 9289121807 is on WhatsApp. It is the only phone number on the site.
 - Address: add the building or floor details and PIN code (`companyData.js`).
 - **Enquiry email:** verify `novixsoftwares.com` in Resend, set `RESEND_FROM`, then send one test enquiry from the live site and check it arrives and that Reply goes to the visitor. Resend and Render process the enquiries, so the privacy policy should say so.
 - Check the compliance, performance, guarantee, support and ranking claims carried over from the old website (the detailed list, `CONTENT_REVIEW.md`, is kept outside this repository).

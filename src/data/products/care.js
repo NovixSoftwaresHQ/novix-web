@@ -20,7 +20,7 @@ export default {
       ],
       "description": "Run outpatient and inpatient work across specialties from one system, with digital medical records and prescriptions, pharmacy stock, links to your diagnostic lab and records organised in line with NABH.",
       "whatsappLabel": "Talk on WhatsApp",
-      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Clinic%20%26%20Hospital%20Management%20System.",
+      "whatsapp": "https://wa.me/919289121807?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Clinic%20%26%20Hospital%20Management%20System.",
       "highlights": [
         "Mobile-first apps",
         "SMS & WhatsApp alerts",
@@ -308,7 +308,7 @@ export default {
     "cta": {
       "title": "Ask to see the hospital software working",
       "text": "Ask for a free demo with no obligation. We will focus on the modules you care about and discuss changes, hosting options and timing.",
-      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Clinic%20%26%20Hospital%20Management%20System."
+      "whatsapp": "https://wa.me/919289121807?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Clinic%20%26%20Hospital%20Management%20System."
     }
   },
   "field-service-management-software": {
@@ -330,7 +330,7 @@ export default {
       ],
       "description": "Give your field engineers and delivery staff jobs on their phones, with GPS route planning, digital work orders and customer approval collected on the spot.",
       "whatsappLabel": "Talk on WhatsApp",
-      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Field%20Service%20Management%20Software.",
+      "whatsapp": "https://wa.me/919289121807?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Field%20Service%20Management%20Software.",
       "highlights": [
         "Mobile-first apps",
         "SMS & WhatsApp alerts",
@@ -618,7 +618,7 @@ export default {
     "cta": {
       "title": "Ask to see the field service software working",
       "text": "Ask for a free demo with no obligation. We will focus on the modules you care about and discuss changes, hosting options and timing.",
-      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Field%20Service%20Management%20Software."
+      "whatsapp": "https://wa.me/919289121807?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Field%20Service%20Management%20Software."
     }
   },
   "visitor-security-management-software": {
@@ -640,7 +640,7 @@ export default {
       ],
       "description": "Manage who enters your office, plant or tech park with online registration, approval by the host, QR badges and a live count of people on site for emergencies.",
       "whatsappLabel": "Talk on WhatsApp",
-      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Visitor%20%26%20Security%20Management.",
+      "whatsapp": "https://wa.me/919289121807?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Visitor%20%26%20Security%20Management.",
       "highlights": [
         "Mobile-first apps",
         "SMS & WhatsApp alerts",
@@ -928,7 +928,7 @@ export default {
     "cta": {
       "title": "Ask to see visitor management working",
       "text": "Ask for a free demo with no obligation. We will focus on the modules you care about and discuss changes, hosting options and timing.",
-      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Visitor%20%26%20Security%20Management."
+      "whatsapp": "https://wa.me/919289121807?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Visitor%20%26%20Security%20Management."
     }
   },
   "healthcare-telemedicine-portal-development": {
@@ -950,7 +950,7 @@ export default {
       ],
       "description": "Online healthcare portals with encrypted HD video visits, digital prescriptions, long-term health records and links to the ABDM health locker.",
       "whatsappLabel": "Talk on WhatsApp",
-      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Healthcare%20%26%20Telemedicine%20Portal.",
+      "whatsapp": "https://wa.me/919289121807?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Healthcare%20%26%20Telemedicine%20Portal.",
       "highlights": [
         "Mobile-first apps",
         "SMS & WhatsApp alerts",
@@ -1238,7 +1238,7 @@ export default {
     "cta": {
       "title": "Ask to see the telemedicine portal working",
       "text": "Ask for a free demo with no obligation. We will focus on the modules you care about and discuss changes, hosting options and timing.",
-      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Healthcare%20%26%20Telemedicine%20Portal."
+      "whatsapp": "https://wa.me/919289121807?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Healthcare%20%26%20Telemedicine%20Portal."
     }
   }
 }

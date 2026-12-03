@@ -246,7 +246,7 @@ export default {
     "cta": {
       "title": "Ready to plan your website?",
       "text": "Tell us briefly what you need, or share a website you like. We will propose the scope, schedule and a suitable platform.",
-      "whatsapp": "https://wa.me/919026684201"
+      "whatsapp": "https://wa.me/919289121807"
     }
   },
   "ecommerce-website-development-company-in-india": {
@@ -514,7 +514,7 @@ export default {
     "cta": {
       "title": "Ready to plan your online store?",
       "text": "Tell us briefly what you need, or share a website you like. We will propose the scope, schedule and a suitable platform.",
-      "whatsapp": "https://wa.me/919026684201"
+      "whatsapp": "https://wa.me/919289121807"
     }
   },
   "custom-portal-development": {
@@ -785,7 +785,7 @@ export default {
     "cta": {
       "title": "Ready to plan your portal?",
       "text": "Tell us briefly what you need, or share a website you like. We will propose the scope, schedule and a suitable platform.",
-      "whatsapp": "https://wa.me/919026684201"
+      "whatsapp": "https://wa.me/919289121807"
     }
   },
   "enterprise-dashboard-development": {
@@ -1055,7 +1055,7 @@ export default {
     "cta": {
       "title": "Ready to plan your dashboard?",
       "text": "Tell us briefly what you need, or share a website you like. We will propose the scope, schedule and a suitable platform.",
-      "whatsapp": "https://wa.me/919026684201"
+      "whatsapp": "https://wa.me/919289121807"
     }
   },
   "php-development-company": {
@@ -1329,7 +1329,7 @@ export default {
     "cta": {
       "title": "Ready to discuss your PHP work?",
       "text": "Tell us briefly what you need, or share a website you like. We will propose the scope, schedule and a suitable platform.",
-      "whatsapp": "https://wa.me/919026684201"
+      "whatsapp": "https://wa.me/919289121807"
     }
   },
   "wordpress-development-company-in-india": {
@@ -1597,7 +1597,7 @@ export default {
     "cta": {
       "title": "Ready to plan your WordPress site?",
       "text": "Tell us briefly what you need, or share a website you like. We will propose the scope, schedule and a suitable platform.",
-      "whatsapp": "https://wa.me/919026684201"
+      "whatsapp": "https://wa.me/919289121807"
     }
   },
   "joomla-development-company": {
@@ -1866,7 +1866,7 @@ export default {
     "cta": {
       "title": "Ready to discuss your Joomla site?",
       "text": "Tell us briefly what you need, or share a website you like. We will propose the scope, schedule and a suitable platform.",
-      "whatsapp": "https://wa.me/919026684201"
+      "whatsapp": "https://wa.me/919289121807"
     }
   },
   "interspire-development-company": {
@@ -2135,7 +2135,7 @@ export default {
     "cta": {
       "title": "Ready to discuss your Interspire setup?",
       "text": "Tell us briefly what you need, or share a website you like. We will propose the scope, schedule and a suitable platform.",
-      "whatsapp": "https://wa.me/919026684201"
+      "whatsapp": "https://wa.me/919289121807"
     }
   },
   "full-stack-web-development-services": {
@@ -2407,7 +2407,7 @@ export default {
     "cta": {
       "title": "Have a web application to build?",
       "text": "Tell us briefly what you need, or share a website you like. We will propose the scope, schedule and a suitable platform.",
-      "whatsapp": "https://wa.me/919026684201"
+      "whatsapp": "https://wa.me/919289121807"
     }
   },
   "shopify-development-agency-in-india": {
@@ -2675,7 +2675,7 @@ export default {
     "cta": {
       "title": "Ready to plan your Shopify store?",
       "text": "Tell us briefly what you need, or share a website you like. We will propose the scope, schedule and a suitable platform.",
-      "whatsapp": "https://wa.me/919026684201"
+      "whatsapp": "https://wa.me/919289121807"
     }
   }
 }

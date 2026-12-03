@@ -20,7 +20,7 @@ export default {
       ],
       "description": "Parse resumes, coordinate interviews and send digital offer letters with an Applicant Tracking System (ATS).",
       "whatsappLabel": "Talk on WhatsApp",
-      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20ATS%20%26%20Recruitment%20Software.",
+      "whatsapp": "https://wa.me/919289121807?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20ATS%20%26%20Recruitment%20Software.",
       "highlights": [
         "Your brand, your domain",
         "Responsive web + apps",
@@ -291,7 +291,7 @@ export default {
     "cta": {
       "title": "Ask to see the recruitment software working",
       "text": "Ask for a free demo with no obligation. We will focus on the modules you care about and discuss changes, hosting options and timing.",
-      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20ATS%20%26%20Recruitment%20Software."
+      "whatsapp": "https://wa.me/919289121807?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20ATS%20%26%20Recruitment%20Software."
     }
   },
   "mass-email-marketing-software": {
@@ -313,7 +313,7 @@ export default {
       ],
       "description": "Reach large lists with promotional and transaction messages using your own SMTP relays. The software warms up new IPs, groups your audience and reports on each campaign.",
       "whatsappLabel": "Talk on WhatsApp",
-      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Mass%20Email%20Marketing%20Software.",
+      "whatsapp": "https://wa.me/919289121807?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Mass%20Email%20Marketing%20Software.",
       "highlights": [
         "Your brand, your domain",
         "Responsive web + apps",
@@ -584,7 +584,7 @@ export default {
     "cta": {
       "title": "Ask to see the bulk email software working",
       "text": "Ask for a free demo with no obligation. We will focus on the modules you care about and discuss changes, hosting options and timing.",
-      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Mass%20Email%20Marketing%20Software."
+      "whatsapp": "https://wa.me/919289121807?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Mass%20Email%20Marketing%20Software."
     }
   },
   "smart-ivr-telephony-system": {
@@ -606,7 +606,7 @@ export default {
       ],
       "description": "A cloud phone system with IVR menus, call routing to your team, recording and CRM links, so business calls can be answered or captured at any hour.",
       "whatsappLabel": "Talk on WhatsApp",
-      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Cloud%20IVR%20%26%20Telephony%20System.",
+      "whatsapp": "https://wa.me/919289121807?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Cloud%20IVR%20%26%20Telephony%20System.",
       "highlights": [
         "Your brand, your domain",
         "Responsive web + apps",
@@ -877,7 +877,7 @@ export default {
     "cta": {
       "title": "Ask to see the cloud phone system working",
       "text": "Ask for a free demo with no obligation. We will focus on the modules you care about and discuss changes, hosting options and timing.",
-      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Cloud%20IVR%20%26%20Telephony%20System."
+      "whatsapp": "https://wa.me/919289121807?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Cloud%20IVR%20%26%20Telephony%20System."
     }
   },
   "news-classified-portal-development": {
@@ -899,7 +899,7 @@ export default {
       ],
       "description": "Digital publications, classified ad marketplaces and regional news sites with page caching, news sitemaps and subscription paywalls.",
       "whatsappLabel": "Talk on WhatsApp",
-      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20News%20%26%20Classified%20Portal.",
+      "whatsapp": "https://wa.me/919289121807?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20News%20%26%20Classified%20Portal.",
       "highlights": [
         "Your brand, your domain",
         "Responsive web + apps",
@@ -1170,7 +1170,7 @@ export default {
     "cta": {
       "title": "Ask to see the news portal working",
       "text": "Ask for a free demo with no obligation. We will focus on the modules you care about and discuss changes, hosting options and timing.",
-      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20News%20%26%20Classified%20Portal."
+      "whatsapp": "https://wa.me/919289121807?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20News%20%26%20Classified%20Portal."
     }
   },
   "real-estate-property-portal-development": {
@@ -1192,7 +1192,7 @@ export default {
       ],
       "description": "A property portal where buyers search by map and filters and view virtual tours, while builders and brokers receive enquiries by WhatsApp.",
       "whatsappLabel": "Talk on WhatsApp",
-      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Real%20Estate%20%26%20Property%20Portal.",
+      "whatsapp": "https://wa.me/919289121807?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Real%20Estate%20%26%20Property%20Portal.",
       "highlights": [
         "Your brand, your domain",
         "Responsive web + apps",
@@ -1463,7 +1463,7 @@ export default {
     "cta": {
       "title": "Ask to see the property portal working",
       "text": "Ask for a free demo with no obligation. We will focus on the modules you care about and discuss changes, hosting options and timing.",
-      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Real%20Estate%20%26%20Property%20Portal."
+      "whatsapp": "https://wa.me/919289121807?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Real%20Estate%20%26%20Property%20Portal."
     }
   },
   "matrimonial-portal-development": {
@@ -1485,7 +1485,7 @@ export default {
       ],
       "description": "Matchmaking platforms with AI compatibility matching, Vedic Kundli matching, photo and contact privacy controls and paid membership tiers.",
       "whatsappLabel": "Talk on WhatsApp",
-      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Matrimonial%20%26%20Matchmaking%20Portal.",
+      "whatsapp": "https://wa.me/919289121807?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Matrimonial%20%26%20Matchmaking%20Portal.",
       "highlights": [
         "Your brand, your domain",
         "Responsive web + apps",
@@ -1756,7 +1756,7 @@ export default {
     "cta": {
       "title": "Ask to see the matrimonial portal working",
       "text": "Ask for a free demo with no obligation. We will focus on the modules you care about and discuss changes, hosting options and timing.",
-      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Matrimonial%20%26%20Matchmaking%20Portal."
+      "whatsapp": "https://wa.me/919289121807?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Matrimonial%20%26%20Matchmaking%20Portal."
     }
   },
   "fintech-financial-portal-development": {
@@ -1781,7 +1781,7 @@ export default {
       ],
       "description": "Fintech platforms, loan origination portals and investment tools with video KYC, credit bureau checks and NPCI e-NACH collection through authorised providers.",
       "whatsappLabel": "Talk on WhatsApp",
-      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20FinTech%20%26%20Financial%20Portal%20Development.",
+      "whatsapp": "https://wa.me/919289121807?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20FinTech%20%26%20Financial%20Portal%20Development.",
       "highlights": [
         "Your brand, your domain",
         "Responsive web + apps",
@@ -2052,7 +2052,7 @@ export default {
     "cta": {
       "title": "Ask to see the fintech portal working",
       "text": "Ask for a free demo with no obligation. We will focus on the modules you care about and discuss changes, hosting options and timing.",
-      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20FinTech%20%26%20Financial%20Portal%20Development."
+      "whatsapp": "https://wa.me/919289121807?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20FinTech%20%26%20Financial%20Portal%20Development."
     }
   },
   "digital-advertising-portal-development": {
@@ -2074,7 +2074,7 @@ export default {
       ],
       "description": "Run your own advertising platform, with advertiser self-service, publisher supply tools, header bidding, click fraud defences and ad decisions designed to take under 10 ms.",
       "whatsappLabel": "Talk on WhatsApp",
-      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Digital%20Advertising%20Portal.",
+      "whatsapp": "https://wa.me/919289121807?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Digital%20Advertising%20Portal.",
       "highlights": [
         "Your brand, your domain",
         "Responsive web + apps",
@@ -2345,7 +2345,7 @@ export default {
     "cta": {
       "title": "Ask to see the advertising portal working",
       "text": "Ask for a free demo with no obligation. We will focus on the modules you care about and discuss changes, hosting options and timing.",
-      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Digital%20Advertising%20Portal."
+      "whatsapp": "https://wa.me/919289121807?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Digital%20Advertising%20Portal."
     }
   },
   "live-chat-messaging-system": {
@@ -2367,7 +2367,7 @@ export default {
       ],
       "description": "A light live chat tool using WebSockets, with chats routed to the right agent, saved replies, prompts based on visitor behaviour and CRM sync, to help more visitors buy.",
       "whatsappLabel": "Talk on WhatsApp",
-      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Live%20Chat%20%26%20Messaging%20System.",
+      "whatsapp": "https://wa.me/919289121807?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Live%20Chat%20%26%20Messaging%20System.",
       "highlights": [
         "Your brand, your domain",
         "Responsive web + apps",
@@ -2638,7 +2638,7 @@ export default {
     "cta": {
       "title": "Ask to see the live chat working",
       "text": "Ask for a free demo with no obligation. We will focus on the modules you care about and discuss changes, hosting options and timing.",
-      "whatsapp": "https://wa.me/919026684201?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Live%20Chat%20%26%20Messaging%20System."
+      "whatsapp": "https://wa.me/919289121807?text=Hi%20Novix%2C%20I%27d%20like%20a%20demo%20of%20your%20Live%20Chat%20%26%20Messaging%20System."
     }
   }
 }
